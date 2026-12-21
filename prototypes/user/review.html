@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="author" content="罗文杰 121052024040">
+<title>服务评价 - 居家养老服务平台</title>
+<style>
+:root{--blue:#165DFF;--blue-d:#0E42D2;--cyan:#0FC6C2;--orange:#FF7D00;--orange-l:#FFF3E8;--bg:#F2F6FC;--card:#FFFFFF;--text:#1D2129;--muted:#4E5969;--line:#E2E8F0;--ok:#00B42A;--ok-l:#E8FFEA;--danger:#F53F3F;--danger-l:#FFECE8;--blue-l:#E8F0FF;--shadow:0 6px 18px rgba(22,93,255,.08);}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html,body{margin:0;padding:0;}
+body{font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC","Heiti SC",Arial,sans-serif;background:#DCE5F2;color:var(--text);line-height:1.5;}
+.phone{width:390px;min-height:844px;margin:0 auto;background:var(--bg);position:relative;overflow:hidden;font-size:16px;padding-bottom:26px;}
+.phone.large{font-size:18px;}
+@media(max-width:400px){.phone{width:100%;}}
+.topbar{background:linear-gradient(135deg,#0E42D2 0%,#165DFF 55%,#0FC6C2 115%);color:#fff;padding:14px 20px 42px;border-radius:0 0 28px 28px;position:relative;}
+.topbar.login{padding:18px 20px 62px;}
+.status{display:flex;justify-content:space-between;align-items:center;font-size:.72em;opacity:.88;margin-bottom:14px;letter-spacing:.02em;}
+.brand{display:flex;align-items:center;gap:10px;margin:12px 0 8px;}
+.brand-icon{width:48px;height:48px;border-radius:15px;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;flex:0 0 auto;}
+.brand-icon svg{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;}
+.brand-title{font-size:1.55em;font-weight:800;letter-spacing:.02em;line-height:1.2;}
+.brand-sub{font-size:.82em;opacity:.9;margin-top:3px;}
+.hero-desc{font-size:.9em;opacity:.94;margin:10px 0 0;line-height:1.55;}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:2px;}
+.back{width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;color:#fff;text-decoration:none;font-size:1.5em;line-height:1;padding-bottom:3px;}
+.nav-title{font-size:1.22em;font-weight:700;flex:1;text-align:center;}
+.nav-right{min-width:40px;text-align:right;font-size:.84em;opacity:.9;}
+.content{padding:0 16px;margin-top:-26px;position:relative;}
+.topbar.login + .content{margin-top:-38px;}
+.card{background:var(--card);border-radius:18px;padding:17px 16px;box-shadow:var(--shadow);margin-bottom:13px;border:1px solid rgba(22,93,255,.05);}
+.sec-title{display:flex;align-items:center;gap:8px;font-size:1.08em;font-weight:800;margin:0 0 12px;color:var(--text);}
+.sec-title .dot{width:5px;height:17px;border-radius:3px;background:linear-gradient(180deg,var(--blue),var(--cyan));display:inline-block;}
+.sec-title small{font-size:.72em;color:var(--muted);font-weight:400;margin-left:auto;}
+.muted{color:var(--muted);}
+.tiny{font-size:.76em;color:var(--muted);line-height:1.55;}
+.row{display:flex;align-items:center;gap:10px;}
+.between{display:flex;align-items:center;justify-content:space-between;gap:10px;}
+.label{font-size:.86em;color:var(--muted);margin:0 0 6px;font-weight:600;}
+.input,select,textarea{width:100%;border:1.5px solid var(--line);background:#FBFCFE;border-radius:12px;min-height:48px;padding:11px 13px;font-size:1em;color:var(--text);font-family:inherit;outline:none;transition:border-color .15s,box-shadow .15s;}
+.input:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(22,93,255,.1);background:#fff;}
+textarea{min-height:92px;resize:none;line-height:1.6;}
+.field{margin-bottom:12px;}
+.field:last-child{margin-bottom:0;}
+.input-wrap{position:relative;}
+.input-icon{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:20px;height:20px;stroke:#86909C;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none;}
+.input.with-icon{padding-left:41px;}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;border-radius:14px;border:0;background:linear-gradient(135deg,var(--blue),#2C7BFF 55%,var(--cyan));color:#fff;font-size:1.08em;font-weight:800;text-decoration:none;cursor:pointer;box-shadow:0 7px 16px rgba(22,93,255,.24);font-family:inherit;letter-spacing:.02em;}
+.btn:active{transform:translateY(1px);}
+.btn.secondary{background:#fff;color:var(--blue);border:1.5px solid var(--blue);box-shadow:none;}
+.btn.orange{background:linear-gradient(135deg,#FF9A2E,var(--orange));box-shadow:0 7px 16px rgba(255,125,0,.22);}
+.btn.ghost{background:var(--blue-l);color:var(--blue);box-shadow:none;}
+.btn.small{min-height:44px;font-size:.94em;border-radius:12px;}
+.btn-row{display:flex;gap:10px;}
+.btn-row .btn{flex:1;}
+.btn-line{display:block;text-align:center;color:var(--blue);font-size:.9em;text-decoration:none;padding:12px 4px 2px;font-weight:600;}
+.seg{display:flex;background:#EEF3FB;border-radius:13px;padding:4px;gap:4px;}
+.seg button{flex:1;min-height:44px;border:0;border-radius:10px;background:transparent;color:var(--muted);font-size:.98em;font-weight:700;font-family:inherit;cursor:pointer;}
+.seg button.on{background:#fff;color:var(--blue);box-shadow:0 2px 8px rgba(22,93,255,.14);}
+.code-row{display:flex;gap:10px;}
+.code-row .input{flex:1;}
+.code-btn{flex:0 0 118px;min-height:48px;border-radius:12px;border:1.5px solid var(--blue);background:var(--blue-l);color:var(--blue);font-weight:700;font-size:.9em;font-family:inherit;cursor:pointer;}
+.switch-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:2px 0;}
+.switch{width:52px;height:30px;border-radius:15px;background:#C9CDD4;position:relative;border:0;padding:0;cursor:pointer;flex:0 0 auto;transition:background .2s;}
+.switch::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 2px 5px rgba(0,0,0,.18);transition:left .2s;}
+.switch[aria-checked="true"]{background:var(--blue);}
+.switch[aria-checked="true"]::after{left:25px;}
+.notice{display:flex;gap:9px;align-items:flex-start;background:var(--blue-l);border-radius:12px;padding:11px 12px;color:#1B4FBF;font-size:.82em;line-height:1.55;}
+.notice.orange{background:var(--orange-l);color:#9A4B00;}
+.notice.green{background:var(--ok-l);color:#0A6B1D;}
+.notice svg{width:18px;height:18px;flex:0 0 auto;margin-top:1px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.pill{display:inline-flex;align-items:center;padding:3px 9px;border-radius:999px;font-size:.72em;font-weight:700;background:var(--blue-l);color:var(--blue);white-space:nowrap;}
+.pill.green{background:var(--ok-l);color:#0A7A22;}
+.pill.orange{background:var(--orange-l);color:#B55400;}
+.pill.gray{background:#F2F3F5;color:#4E5969;}
+/* ability scale */
+.ability-row{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px dashed #E8EDF5;}
+.ability-row:last-child{border-bottom:0;padding-bottom:2px;}
+.ability-name{width:5.2em;font-size:.9em;font-weight:600;flex:0 0 auto;line-height:1.3;}
+.ability-opts{display:flex;gap:5px;flex:1;}
+.ability-opts button{flex:1;min-height:38px;padding:0 2px;border-radius:9px;border:1.5px solid var(--line);background:#FBFCFE;color:var(--muted);font-size:.74em;font-weight:600;font-family:inherit;cursor:pointer;line-height:1.2;}
+.ability-opts button.on{background:var(--blue);border-color:var(--blue);color:#fff;box-shadow:0 3px 8px rgba(22,93,255,.2);}
+.score-box{display:flex;align-items:center;justify-content:space-between;background:linear-gradient(135deg,#F0F6FF,#EDFBF9);border-radius:13px;padding:11px 13px;margin-bottom:6px;}
+.score-num{font-size:1.35em;font-weight:800;color:var(--blue);line-height:1.1;}
+.score-label{font-size:.74em;color:var(--muted);margin-bottom:2px;}
+.check-row{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;background:#F8FAFF;border-radius:12px;border:1.5px solid #DDE8FF;}
+.check-row input{width:22px;height:22px;accent-color:var(--blue);flex:0 0 auto;margin-top:1px;}
+.check-row label{font-size:.86em;line-height:1.55;}
+/* service cards */
+.category-row{display:flex;gap:7px;overflow:auto;padding:2px 0 10px;}
+.category-row button{flex:0 0 auto;min-height:40px;padding:0 13px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--muted);font-size:.86em;font-weight:700;font-family:inherit;}
+.category-row button.on{background:var(--blue);border-color:var(--blue);color:#fff;}
+.service-card{border:2px solid var(--line);border-radius:15px;padding:13px 13px 12px;margin-bottom:10px;background:#fff;position:relative;cursor:pointer;transition:border-color .15s,box-shadow .15s;}
+.service-card:last-child{margin-bottom:0;}
+.service-card.selected{border-color:var(--blue);box-shadow:0 5px 14px rgba(22,93,255,.12);background:#FBFDFF;}
+.service-card.selected::after{content:"已选";position:absolute;right:12px;top:12px;background:var(--blue);color:#fff;font-size:.68em;font-weight:700;padding:2px 8px;border-radius:999px;}
+.service-head{display:flex;align-items:center;gap:7px;padding-right:44px;}
+.service-name{font-size:1em;font-weight:800;}
+.service-desc{font-size:.78em;color:var(--muted);margin:5px 0 9px;line-height:1.5;}
+.price-row{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;}
+.price-now{font-size:1.18em;font-weight:800;color:var(--orange);}
+.price-old{font-size:.78em;color:#86909C;text-decoration:line-through;}
+.price-tag{font-size:.7em;color:#0A7A22;background:var(--ok-l);padding:2px 7px;border-radius:6px;font-weight:700;}
+.slot-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;}
+.slot{min-height:50px;border-radius:12px;border:1.5px solid var(--line);background:#FBFCFE;font-size:.86em;font-weight:700;color:var(--muted);font-family:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.25;gap:1px;}
+.slot b{font-size:.84em;font-weight:700;}
+.slot span{font-size:1em;font-weight:800;}
+.slot.on{border-color:var(--blue);background:var(--blue);color:#fff;box-shadow:0 4px 10px rgba(22,93,255,.2);}
+.summary-row{display:flex;justify-content:space-between;gap:10px;font-size:.86em;padding:5px 0;}
+.summary-row b{color:var(--text);font-weight:700;}
+.summary-total{border-top:1px dashed #DDE5F0;margin-top:6px;padding-top:9px;font-size:.92em;}
+.summary-total b{color:var(--orange);font-size:1.15em;}
+/* timeline */
+.order-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;}
+.order-name{font-size:1.1em;font-weight:800;margin:0 0 4px;}
+.order-meta{font-size:.78em;color:var(--muted);line-height:1.55;}
+.timeline{margin:6px 4px 0 4px;}
+.tl-item{display:flex;gap:11px;position:relative;padding-bottom:19px;}
+.tl-item:last-child{padding-bottom:0;}
+.tl-item::before{content:"";position:absolute;left:11px;top:24px;bottom:-2px;width:2px;background:#DDE5F0;}
+.tl-item:last-child::before{display:none;}
+.tl-dot{width:24px;height:24px;border-radius:50%;background:#DDE5F0;color:#fff;display:flex;align-items:center;justify-content:center;font-size:.7em;font-weight:800;flex:0 0 auto;z-index:1;}
+.tl-item.done .tl-dot{background:var(--ok);}
+.tl-item.current .tl-dot{background:var(--blue);box-shadow:0 0 0 4px rgba(22,93,255,.15);}
+.tl-item.current::before{background:linear-gradient(var(--blue),#DDE5F0);}
+.tl-body{padding-top:1px;flex:1;}
+.tl-title{display:flex;align-items:center;gap:8px;font-size:.94em;font-weight:700;}
+.tl-time{font-size:.76em;color:var(--muted);margin-top:3px;line-height:1.5;}
+.staff-card{display:flex;gap:12px;align-items:center;}
+.avatar{width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,#DDE9FF,#D5FAF7);color:var(--blue);display:flex;align-items:center;justify-content:center;font-size:1.25em;font-weight:800;flex:0 0 auto;}
+.staff-name{font-size:1em;font-weight:800;display:flex;align-items:center;gap:6px;flex-wrap:wrap;}
+.staff-desc{font-size:.78em;color:var(--muted);line-height:1.55;margin-top:3px;}
+.photo-row{display:flex;gap:9px;margin-top:10px;}
+.photo-ph{flex:1;height:74px;border-radius:11px;border:1.5px dashed #C9D6EB;background:#F7FAFF;display:flex;align-items:center;justify-content:center;color:#86909C;font-size:.74em;}
+/* review */
+.stars{display:flex;gap:8px;justify-content:center;margin:2px 0 6px;}
+.stars button{border:0;background:transparent;font-size:2em;line-height:1;color:#D9DEE7;cursor:pointer;padding:2px 3px;}
+.stars button.on{color:#FFB400;text-shadow:0 3px 8px rgba(255,180,0,.25);}
+.rating-text{text-align:center;font-size:.84em;color:var(--muted);margin-bottom:4px;}
+.tags{display:flex;flex-wrap:wrap;gap:8px;}
+.tag{min-height:40px;padding:0 13px;border-radius:999px;border:1.5px solid var(--line);background:#FBFCFE;color:var(--muted);font-size:.84em;font-weight:600;font-family:inherit;cursor:pointer;}
+.tag.on{background:var(--blue-l);border-color:var(--blue);color:var(--blue);}
+.complaint-card{border:1.5px solid #FFD8B5;background:#FFFBF7;}
+.complaint-title{display:flex;align-items:center;gap:8px;font-size:.98em;font-weight:800;color:#9A4B00;margin-bottom:4px;}
+.complaint-box{display:none;margin-top:11px;}
+.complaint-box.show{display:block;}
+.link-btn{border:0;background:none;color:var(--blue);font-family:inherit;font-size:inherit;font-weight:700;cursor:pointer;padding:6px 2px;text-decoration:underline;}
+.success-box{display:none;background:linear-gradient(135deg,#F0FFF4,#EDFBF9);border:1.5px solid #B7F0C2;color:#0A6B1D;border-radius:14px;padding:13px 14px;margin-bottom:12px;font-size:.9em;font-weight:700;line-height:1.6;}
+.success-box.show{display:block;}
+.step-dots{display:flex;gap:5px;justify-content:center;margin-top:8px;}
+.step-dots span{width:22px;height:4px;border-radius:2px;background:#DCE4F0;}
+.step-dots span.on{background:var(--blue);}
+</style>
+</head>
+<body>
+<div class="phone" id="phone">
+
+  <header class="topbar">
+    <div class="status"><span>09:41</span><span>5G · 100%</span></div>
+    <div class="nav-row">
+      <a class="back" href="progress.html" aria-label="返回进度">‹</a>
+      <div class="nav-title">服务评价</div>
+      <div class="nav-right">4/4</div>
+    </div>
+  </header>
+
+  <main class="content">
+    <div class="success-box" id="successBox">
+      评价已提交，感谢您的反馈！<br>
+      <span style="font-weight:400;">您的评价将计入服务人员与服务机构信用记录，平台将在1个工作日内完成展示审核。</span>
+      <div class="btn-row" style="margin-top:10px;">
+        <a class="btn small secondary" href="progress.html" style="text-decoration:none;">查看服务进度</a>
+        <a class="btn small" href="login.html" style="text-decoration:none;">返回首页</a>
+      </div>
+    </div>
+
+    <section class="card">
+      <div class="sec-title"><span class="dot"></span>本次服务<small>工单已完成</small></div>
+      <div>
+        <div class="order-name" style="margin-bottom:3px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;">上门助浴 · 60分钟 <span class="pill green">已完成</span></div>
+        <div class="order-meta">服务人员：王丽华　｜　工单号：WO20261221008<br>服务机构：鼓楼区康乐居家养老服务中心<br>服务时间：12月23日 09:00—10:02</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="sec-title"><span class="dot"></span>总体评分<small>1～5星</small></div>
+      <div class="stars" id="stars" role="radiogroup" aria-label="评分">
+        <button type="button" data-v="1" aria-label="1星">★</button>
+        <button type="button" data-v="2" aria-label="2星">★</button>
+        <button type="button" data-v="3" aria-label="3星">★</button>
+        <button type="button" data-v="4" aria-label="4星" class="on">★</button>
+        <button type="button" data-v="5" aria-label="5星">★</button>
+      </div>
+      <div class="rating-text" id="ratingText">4星 · 满意，服务过程规范</div>
+      <div class="label" style="margin-top:13px;">选择评价标签（可多选）</div>
+      <div class="tags" id="tags">
+        <button type="button" class="tag on">准时上门</button>
+        <button type="button" class="tag on">专业细致</button>
+        <button type="button" class="tag on">态度亲切</button>
+        <button type="button" class="tag">沟通清晰</button>
+        <button type="button" class="tag">收费透明</button>
+        <button type="button" class="tag">环境整洁</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="sec-title"><span class="dot"></span>文字评价</div>
+      <textarea id="commentBox" placeholder="请写下本次服务的感受与建议，例如服务态度、专业程度、上门准时情况等。" aria-label="文字评价">王阿姨很细心，提前十分钟到门口，测了水温也做了防滑，父亲洗完很舒服。希望下次能多带一条干毛巾。</textarea>
+      <div class="tiny" style="margin-top:7px;">评价内容请勿包含身份证号、手机号、住址等隐私信息；每个工单可评价1次，7天内可修改1次。</div>
+    </section>
+
+    <section class="card complaint-card">
+      <div class="complaint-title">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FF7D00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9.5 17h-19L12 3z"/><path d="M12 9v5"/><circle cx="12" cy="17" r=".8" fill="#FF7D00" stroke="none"/></svg>
+        投诉入口｜对本次服务不满意？
+      </div>
+      <div class="tiny" style="margin-bottom:10px;">投诉将自动关联工单，平台承诺2天（2880分钟）内首次响应；超时未响应自动升级平台负责人督办，回访不满意不结案。</div>
+      <div class="btn-row">
+        <button type="button" class="btn small secondary" id="showComplaint">在线提交投诉</button>
+        <a class="btn small ghost" href="tel:059112349" style="text-decoration:none;">电话投诉 12349</a>
+      </div>
+      <div class="complaint-box" id="complaintBox">
+        <div class="field">
+          <label class="label" for="complaintType">投诉类型</label>
+          <select id="complaintType" aria-label="投诉类型">
+            <option>服务态度</option>
+            <option>服务质量</option>
+            <option>虚假签到 / 迟到早退</option>
+            <option>收费争议</option>
+            <option>人身安全</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="label" for="complaintText">投诉内容</label>
+          <textarea id="complaintText" style="min-height:72px;" placeholder="请描述发生的时间、经过和您的诉求，可上传照片或录音。" aria-label="投诉内容"></textarea>
+        </div>
+        <button type="button" class="btn small orange" id="submitComplaint">提交投诉（生成投诉单）</button>
+      </div>
+    </section>
+
+    <button type="button" class="btn" id="submitReview">提交评价</button>
+    <div class="row" style="justify-content:space-between;margin-top:4px;">
+      <a class="link-btn" href="progress.html" style="text-decoration:none;font-size:.86em;">返回服务进度</a>
+      <a class="link-btn" href="login.html" style="text-decoration:none;font-size:.86em;">返回登录页</a>
+    </div>
+  </main>
+
+</div>
+<script>
+
+const starBtns = Array.from(document.querySelectorAll('#stars button'));
+const RATING_TEXT = {1:'1星 · 很不满意', 2:'2星 · 不太满意', 3:'3星 · 基本满意', 4:'4星 · 满意，服务过程规范', 5:'5星 · 非常满意，愿意再次预约'};
+let rating = 4;
+function paintStars(n) {
+  starBtns.forEach(b => b.classList.toggle('on', Number(b.dataset.v) <= n));
+  document.getElementById('ratingText').textContent = RATING_TEXT[n];
+}
+starBtns.forEach(b => b.addEventListener('click', () => { rating = Number(b.dataset.v); paintStars(rating); }));
+document.querySelectorAll('#tags .tag').forEach(t => t.addEventListener('click', () => t.classList.toggle('on')));
+document.getElementById('showComplaint').addEventListener('click', () => {
+  document.getElementById('complaintBox').classList.toggle('show');
+});
+document.getElementById('submitComplaint').addEventListener('click', () => {
+  const txt = document.getElementById('complaintText').value.trim();
+  if (!txt) { alert('请填写投诉内容'); return; }
+  alert('投诉已提交，投诉单号 TS20261223003。平台将在2天内首次响应，您可在服务进度中查看处理进展。');
+  document.getElementById('complaintBox').classList.remove('show');
+});
+document.getElementById('submitReview').addEventListener('click', () => {
+  const txt = document.getElementById('commentBox').value.trim();
+  if (!txt) { alert('请填写文字评价'); return; }
+  document.getElementById('successBox').classList.add('show');
+  document.getElementById('submitReview').textContent = '评价已提交';
+  document.getElementById('submitReview').style.opacity = '.65';
+  document.getElementById('successBox').scrollIntoView({behavior:'smooth', block:'center'});
+});
+document.querySelectorAll('a[href^="tel:"]').forEach(a => {
+  a.addEventListener('click', e => { e.preventDefault(); alert('正在为您呼叫：' + a.textContent); });
+});
+paintStars(4);
+
+</script>
+</body>
+</html>
