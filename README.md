@@ -34,3 +34,9 @@ deliverables/     组长个人实验报告
 ## 数据库
 
 `code/db/schema.sql` → `code/db/init.sql` → `code/db/query.sql`，按顺序在 MySQL 8.0 执行。
+
+## 整合说明
+
+三个分支先后合入 `main`：12/21 合入第1～4章与用户端原型，12/27 合入第5～6章与管理端原型、第7～9章与系统实现；最后在 `main` 提交整合报告（`docs/final/`）、可运行代码（`code/`）与个人实验报告。
+
+图3-3 在组员一原始版本基础上由组长补充“补签/取消工单”分支，修订版见 `docs/figures/revisions/`，整合报告中使用的是修订版。

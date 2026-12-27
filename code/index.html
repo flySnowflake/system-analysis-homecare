@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>居家养老服务平台</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-icon">颐</span>
+    <div>
+      <div class="brand-title">居家养老服务平台</div>
+      <div class="brand-sub">街道购买服务 · 演示版 v1.1</div>
+    </div>
+  </div>
+
+  <nav class="roles" id="roleSwitch">
+    <button data-role="user" class="active">用户端</button>
+    <button data-role="admin">管理端</button>
+  </nav>
+
+  <div class="tools">
+    <label class="switch"><input type="checkbox" id="bigFont"> 大字模式</label>
+    <button class="ghost demo-only" id="resetBtn">重置演示数据</button>
+  </div>
+</header>
+
+<nav class="tabs" id="tabBar"></nav>
+
+<main id="app"></main>
+
+<footer class="foot">
+  <span>系统分析与设计大作业 · 居家养老管理系统</span>
+  <span id="footState"></span>
+</footer>
+
+<div id="toast" class="toast"></div>
+<script src="assets/app.js"></script>
+</body>
+</html>
