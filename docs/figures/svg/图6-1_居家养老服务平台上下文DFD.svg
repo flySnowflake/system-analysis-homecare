@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="593" viewBox="0 0 1130 593" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>居家养老服务平台</title>
+<rect x="0" y="0" width="1130" height="593" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2.3"/>
+<g aria-label="0 居家养老服务平台">
+<rect x="456" y="48" width="218" height="430" fill="#EDF5FE" rx="18" stroke="#235E9C" stroke-width="2.7"/>
+<text x="565" y="207.74" text-anchor="middle" font-size="39" fill="#235E9C" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<polyline fill="none" points="529,231.92 601,231.92" stroke-width="2.2" stroke="#83A9CA" stroke-linejoin="round"/>
+<text x="565" y="275.63" text-anchor="middle" font-size="31" fill="#153657" font-weight="700">居家养老</text>
+<text x="565" y="317.79" text-anchor="middle" font-size="31" fill="#153657" font-weight="700">服务平台</text>
+</g>
+<g aria-label="老人">
+<rect x="15" y="48" width="162" height="90" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="96" y="102.36" text-anchor="middle" font-size="26" fill="#153657" font-weight="700">老人</text>
+</g>
+<g aria-label="老人 → 0 预约、健康自报、评价">
+<polyline fill="none" points="177,69 443,69" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="456,69 442,75.23 442,62.77"/>
+<text x="316.5" y="58.65" text-anchor="middle" font-size="23" fill="#153657" font-weight="400">预约、健康自报、评价</text>
+</g>
+<g aria-label="0 → 老人 预约确认、进度通知">
+<polyline fill="none" points="456,117 190,117" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="177,117 191,110.77 191,123.23"/>
+<text x="316.5" y="106.65" text-anchor="middle" font-size="23" fill="#153657" font-weight="400">预约确认、进度通知</text>
+</g>
+<g aria-label="家属">
+<rect x="15" y="161.333" width="162" height="90" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="96" y="215.69" text-anchor="middle" font-size="26" fill="#153657" font-weight="700">家属</text>
+</g>
+<g aria-label="家属 → 0 建档授权、代投诉">
+<polyline fill="none" points="177,182.333 443,182.333" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="456,182.333 442,188.563 442,176.103"/>
+<text x="316.5" y="171.98" text-anchor="middle" font-size="23" fill="#153657" font-weight="400">建档授权、代投诉</text>
+</g>
+<g aria-label="0 → 家属 预警与账单通知">
+<polyline fill="none" points="456,230.333 190,230.333" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="177,230.333 191,224.103 191,236.563"/>
+<text x="316.5" y="219.98" text-anchor="middle" font-size="23" fill="#153657" font-weight="400">预警与账单通知</text>
+</g>
+<g aria-label="服务人员">
+<rect x="15" y="274.667" width="162" height="90" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="96" y="329.03" text-anchor="middle" font-size="26" fill="#153657" font-weight="700">服务人员</text>
+</g>
+<g aria-label="服务人员 → 0 签到签退、服务记录">
+<polyline fill="none" points="177,295.667 443,295.667" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="456,295.667 442,301.897 442,289.437"/>
+<text x="316.5" y="285.32" text-anchor="middle" font-size="23" fill="#153657" font-weight="400">签到签退、服务记录</text>
+</g>
+<g aria-label="0 → 服务人员 派单、老人档案摘要">
+<polyline fill="none" points="456,343.667 190,343.667" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="177,343.667 191,337.437 191,349.897"/>
+<text x="316.5" y="333.32" text-anchor="middle" font-size="23" fill="#153657" font-weight="400">派单、老人档案摘要</text>
+</g>
+<g aria-label="服务机构">
+<rect x="15" y="388" width="162" height="90" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="96" y="442.36" text-anchor="middle" font-size="26" fill="#153657" font-weight="700">服务机构</text>
+</g>
+<g aria-label="服务机构 → 0 资质、项目价格、接单">
+<polyline fill="none" points="177,409 443,409" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="456,409 442,415.23 442,402.77"/>
+<text x="316.5" y="398.65" text-anchor="middle" font-size="23" fill="#153657" font-weight="400">资质、项目价格、接单</text>
+</g>
+<g aria-label="0 → 服务机构 派单与对账数据">
+<polyline fill="none" points="456,457 190,457" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="177,457 191,450.77 191,463.23"/>
+<text x="316.5" y="446.65" text-anchor="middle" font-size="23" fill="#153657" font-weight="400">派单与对账数据</text>
+</g>
+<g aria-label="街道">
+<rect x="922" y="48" width="193" height="90" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="1018.5" y="102.36" text-anchor="middle" font-size="26" fill="#153657" font-weight="700">街道</text>
+</g>
+<g aria-label="街道 → 0 补贴政策、资格审核">
+<polyline fill="none" points="922,69 687,69" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="674,69 688,62.77 688,75.23"/>
+<text x="798" y="58.65" text-anchor="middle" font-size="23" fill="#153657" font-weight="400">补贴政策、资格审核</text>
+</g>
+<g aria-label="0 → 街道 核销汇总、统计报表">
+<polyline fill="none" points="674,117 909,117" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="922,117 908,123.23 908,110.77"/>
+<text x="798" y="106.65" text-anchor="middle" font-size="23" fill="#153657" font-weight="400">核销汇总、统计报表</text>
+</g>
+<g aria-label="社区卫生中心">
+<rect x="922" y="218" width="193" height="90" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="1018.5" y="271.64" text-anchor="middle" font-size="24" fill="#153657" font-weight="700">社区卫生中心</text>
+</g>
+<g aria-label="社区卫生中心 → 0 健康档案、复核意见">
+<polyline fill="none" points="922,239 687,239" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="674,239 688,232.77 688,245.23"/>
+<text x="798" y="228.65" text-anchor="middle" font-size="23" fill="#153657" font-weight="400">健康档案、复核意见</text>
+</g>
+<g aria-label="0 → 社区卫生中心 健康指标、预警事件">
+<polyline fill="none" points="674,287 909,287" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="922,287 908,293.23 908,280.77"/>
+<text x="798" y="276.65" text-anchor="middle" font-size="23" fill="#153657" font-weight="400">健康指标、预警事件</text>
+</g>
+<g aria-label="支付/结算机构">
+<rect x="922" y="388" width="193" height="90" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="1018.5" y="441.64" text-anchor="middle" font-size="24" fill="#153657" font-weight="700">支付/结算机构</text>
+</g>
+<g aria-label="支付/结算机构 → 0 支付结果、对账回执">
+<polyline fill="none" points="922,409 687,409" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="674,409 688,402.77 688,415.23"/>
+<text x="798" y="398.65" text-anchor="middle" font-size="23" fill="#153657" font-weight="400">支付结果、对账回执</text>
+</g>
+<g aria-label="0 → 支付/结算机构 结算单、支付指令">
+<polyline fill="none" points="674,457 909,457" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="922,457 908,463.23 908,450.77"/>
+<text x="798" y="446.65" text-anchor="middle" font-size="23" fill="#153657" font-weight="400">结算单、支付指令</text>
+</g>
+<polyline fill="none" points="16,523 1114,523" stroke-width="1.7" stroke="#C4D3E1" stroke-linejoin="round"/>
+<g aria-label="图例">
+<rect x="118.8" y="547" width="36" height="22" fill="#F5F8FC" rx="0" stroke="#405F7D" stroke-width="2.1"/>
+<text x="169.8" y="565.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">外部实体</text>
+<rect x="371.6" y="546" width="36" height="24" fill="#EDF5FE" rx="7" stroke="#235E9C" stroke-width="2.1"/>
+<text x="422.6" y="565.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">处理过程</text>
+<polyline fill="none" points="624.4,558 654.4,558" stroke-width="2.6" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="665.4,558 653.4,563.34 653.4,552.66"/>
+<text x="675.4" y="565.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">输入平台</text>
+<polyline fill="none" points="877.2,558 907.2,558" stroke-width="2.6" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="918.2,558 906.2,563.34 906.2,552.66"/>
+<text x="928.2" y="565.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">平台输出</text>
+</g>
+</svg>

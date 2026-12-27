@@ -1,0 +1,413 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1330" height="1439" viewBox="0 0 1330 1439" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>服务后系统数据流图</title>
+<rect x="0" y="0" width="1330" height="1439" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2.3"/>
+<polyline fill="none" points="16,1369 1314,1369" stroke-width="1.7" stroke="#C4D3E1" stroke-linejoin="round"/>
+<g aria-label="图例">
+<rect x="66.5714" y="1393" width="36" height="22" fill="#F5F8FC" rx="0" stroke="#405F7D" stroke-width="2.1"/>
+<text x="117.571" y="1410.48" text-anchor="start" font-size="18" fill="#364F67" font-weight="400">外部实体</text>
+<rect x="259.143" y="1392" width="36" height="24" fill="#EDF5FE" rx="7" stroke="#235E9C" stroke-width="2.1"/>
+<text x="310.143" y="1410.48" text-anchor="start" font-size="18" fill="#364F67" font-weight="400">处理过程</text>
+<rect x="451.714" y="1393" width="37" height="22" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2"/>
+<rect x="451.714" y="1393" width="11" height="22" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="502.714" y="1410.48" text-anchor="start" font-size="18" fill="#364F67" font-weight="400">数据存储</text>
+<polyline fill="none" points="644.286,1404 674.286,1404" stroke-width="2.6" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="685.286,1404 673.286,1409.34 673.286,1398.66"/>
+<text x="695.286" y="1410.48" text-anchor="start" font-size="18" fill="#364F67" font-weight="400">输入处理过程</text>
+<polyline fill="none" points="872.857,1404 902.857,1404" stroke-width="2.6" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="913.857,1404 901.857,1409.34 901.857,1398.66"/>
+<text x="923.857" y="1410.48" text-anchor="start" font-size="18" fill="#364F67" font-weight="400">处理过程输出</text>
+<polyline fill="none" points="1101.43,1404 1131.43,1404" stroke-width="2.6" stroke="#153657" stroke-linejoin="round"/>
+<polygon fill="#153657" points="1142.43,1404 1130.43,1409.34 1130.43,1398.66"/>
+<text x="1152.43" y="1410.48" text-anchor="start" font-size="18" fill="#364F67" font-weight="400">过程间数据流</text>
+</g>
+<g aria-label="4.1 投诉受理与升级">
+<rect x="579" y="28" width="198" height="240" fill="#EDF5FE" rx="18" stroke="#235E9C" stroke-width="2.7"/>
+<text x="678" y="117.54" text-anchor="middle" font-size="33" fill="#235E9C" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">4.1</text>
+<polyline fill="none" points="642,138 714,138" stroke-width="2.2" stroke="#83A9CA" stroke-linejoin="round"/>
+<text x="678" y="173.25" text-anchor="middle" font-size="25" fill="#153657" font-weight="700">投诉受理与升级</text>
+</g>
+<polyline fill="none" points="612,269 612,319" stroke-width="2.8" stroke="#153657" stroke-linejoin="round"/>
+<polygon fill="#153657" points="612,331 606.215,318 617.785,318"/>
+<text x="629" y="307.20" text-anchor="start" font-size="20" fill="#153657" font-weight="700">整改完成通知</text>
+<g aria-label="4.2 回访与结案">
+<rect x="579" y="332" width="198" height="282" fill="#EDF5FE" rx="18" stroke="#235E9C" stroke-width="2.7"/>
+<text x="678" y="442.54" text-anchor="middle" font-size="33" fill="#235E9C" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">4.2</text>
+<polyline fill="none" points="642,463 714,463" stroke-width="2.2" stroke="#83A9CA" stroke-linejoin="round"/>
+<text x="678" y="498.25" text-anchor="middle" font-size="25" fill="#153657" font-weight="700">回访与结案</text>
+</g>
+<g aria-label="5.1 费用结算与补贴核销">
+<rect x="579" y="660" width="198" height="314" fill="#EDF5FE" rx="18" stroke="#235E9C" stroke-width="2.7"/>
+<text x="678" y="769.54" text-anchor="middle" font-size="33" fill="#235E9C" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">5.1</text>
+<polyline fill="none" points="642,790 714,790" stroke-width="2.2" stroke="#83A9CA" stroke-linejoin="round"/>
+<text x="678" y="825.25" text-anchor="middle" font-size="25" fill="#153657" font-weight="700">费用结算</text>
+<text x="678" y="859.25" text-anchor="middle" font-size="25" fill="#153657" font-weight="700">与补贴核销</text>
+</g>
+<g aria-label="6.1 月末统计与信用校准">
+<rect x="579" y="1020" width="198" height="320" fill="#EDF5FE" rx="18" stroke="#235E9C" stroke-width="2.7"/>
+<text x="678" y="1132.54" text-anchor="middle" font-size="33" fill="#235E9C" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">6.1</text>
+<polyline fill="none" points="642,1153 714,1153" stroke-width="2.2" stroke="#83A9CA" stroke-linejoin="round"/>
+<text x="678" y="1188.25" text-anchor="middle" font-size="25" fill="#153657" font-weight="700">月末统计</text>
+<text x="678" y="1222.25" text-anchor="middle" font-size="25" fill="#153657" font-weight="700">与信用校准</text>
+</g>
+<g aria-label="老人">
+<rect x="102" y="31" width="166" height="53" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="185" y="65.42" text-anchor="middle" font-size="22" fill="#153657" font-weight="700">老人</text>
+</g>
+<g aria-label="服务机构">
+<rect x="102" y="99.5" width="166" height="88" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="185" y="151.42" text-anchor="middle" font-size="22" fill="#153657" font-weight="700">服务机构</text>
+</g>
+<g aria-label="家属">
+<rect x="102" y="224.5" width="166" height="217" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="185" y="340.92" text-anchor="middle" font-size="22" fill="#153657" font-weight="700">家属</text>
+</g>
+<g aria-label="D3 服务人员">
+<rect x="102" y="467.5" width="166" height="105" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="102" y="467.5" width="51" height="105" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="127.5" y="527.00" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D3</text>
+<text x="210.5" y="527.56" text-anchor="middle" font-size="21" fill="#075D58" font-weight="700">服务人员</text>
+</g>
+<g aria-label="D4 服务机构">
+<rect x="102" y="592.5" width="166" height="97" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="102" y="592.5" width="51" height="97" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="127.5" y="648.00" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D4</text>
+<text x="210.5" y="648.56" text-anchor="middle" font-size="21" fill="#075D58" font-weight="700">服务机构</text>
+</g>
+<g aria-label="街道">
+<rect x="102" y="739.5" width="166" height="155" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="185" y="824.92" text-anchor="middle" font-size="22" fill="#153657" font-weight="700">街道</text>
+</g>
+<g aria-label="支付/结算机构">
+<rect x="102" y="913.5" width="166" height="67" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="185" y="954.56" text-anchor="middle" font-size="21" fill="#153657" font-weight="700">支付/结算机构</text>
+</g>
+<g aria-label="6.1 → D4 信用校准">
+<polyline fill="none" points="579,1109 78,1109 78,676 91,676" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="579,1109 78,1109 78,676 91,676" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="102,676 90,681.34 90,670.66"/>
+<text x="423.5" y="1099.56" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">信用校准</text>
+</g>
+<g aria-label="D4 → 6.1 机构信用分">
+<polyline fill="none" points="102,656 63,656 63,1152 568,1152" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="102,656 63,656 63,1152 568,1152" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="579,1152 567,1157.34 567,1146.66"/>
+<text x="423.5" y="1142.56" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">机构信用分</text>
+</g>
+<g aria-label="6.1 → D3 信用校准">
+<polyline fill="none" points="579,1195 48,1195 48,559 91,559" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="579,1195 48,1195 48,559 91,559" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="102,559 90,564.34 90,553.66"/>
+<text x="423.5" y="1185.56" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">信用校准</text>
+</g>
+<g aria-label="D3 → 6.1 人员信用分">
+<polyline fill="none" points="102,536 33,536 33,1238 568,1238" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="102,536 33,536 33,1238 568,1238" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="579,1238 567,1243.34 567,1232.66"/>
+<text x="423.5" y="1228.56" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">人员信用分</text>
+</g>
+<g aria-label="6.1 → 服务机构 运营报表">
+<polyline fill="none" points="579,1281 18,1281 18,174 91,174" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="579,1281 18,1281 18,174 91,174" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="102,174 90,179.34 90,168.66"/>
+<text x="423.5" y="1271.56" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">运营报表</text>
+</g>
+<g aria-label="5.1 → 老人 账单与支付结果">
+<polyline fill="none" points="579,688 345,688 345,70 279,70" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="579,688 345,688 345,70 279,70" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="268,70 280,64.66 280,75.34"/>
+<text x="462" y="678.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">账单与支付结果</text>
+</g>
+<g aria-label="4.1 → 街道 超时或重大投诉升级">
+<polyline fill="none" points="579,191 319,191 319,753 279,753" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="579,191 319,191 319,753 279,753" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="268,753 280,747.66 280,758.34"/>
+<text x="462" y="181.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">超时或重大投诉升级</text>
+</g>
+<g aria-label="5.1 → 家属 账单与支付结果">
+<polyline fill="none" points="579,731 332,731 332,428 279,428" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="579,731 332,731 332,428 279,428" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="268,428 280,422.66 280,433.34"/>
+<text x="455.5" y="721.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">账单与支付结果</text>
+</g>
+<g aria-label="6.1 → 街道 月度统计报表">
+<polyline fill="none" points="579,1066 306,1066 306,881 279,881" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="579,1066 306,1066 306,881 279,881" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="268,881 280,875.66 280,886.34"/>
+<text x="442.5" y="1056.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">月度统计报表</text>
+</g>
+<g aria-label="D4 → 4.2 机构信用分">
+<polyline fill="none" points="268,606 293,606 293,537 568,537" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="268,606 293,606 293,537 568,537" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="579,537 567,542.34 567,531.66"/>
+<text x="462" y="527.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">机构信用分</text>
+</g>
+<g aria-label="4.2 → D4 信用分调整">
+<polyline fill="none" points="579,580 306,580 306,631 279,631" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="579,580 306,580 306,631 279,631" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="268,631 280,625.66 280,636.34"/>
+<text x="462" y="570.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">信用分调整</text>
+</g>
+<g aria-label="D3 → 4.2 人员信用分">
+<polyline fill="none" points="268,481 293,481 293,451 568,451" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="268,481 293,481 293,451 568,451" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="579,451 567,456.34 567,445.66"/>
+<text x="462" y="441.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">人员信用分</text>
+</g>
+<g aria-label="5.1 → 支付/结算机构 支付指令（个人自付）">
+<polyline fill="none" points="579,903 293,903 293,927 279,927" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="579,903 293,903 293,927 279,927" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="268,927 280,921.66 280,932.34"/>
+<text x="442.5" y="893.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">支付指令（个人自付）</text>
+</g>
+<g aria-label="支付/结算机构 → 5.1 支付结果与支付流水号">
+<polyline fill="none" points="268,967 293,967 293,946 568,946" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="268,967 293,967 293,946 568,946" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="579,946 567,951.34 567,940.66"/>
+<text x="442.5" y="936.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">支付结果与支付流水号</text>
+</g>
+<g aria-label="4.2 → D3 信用分调整">
+<polyline fill="none" points="579,494 293,494 293,508 279,508" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="579,494 293,494 293,508 279,508" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="268,508 280,502.66 280,513.34"/>
+<text x="462" y="484.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">信用分调整</text>
+</g>
+<g aria-label="服务机构 → 4.1 整改措施">
+<polyline fill="none" points="268,113 293,113 293,101 568,101" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="268,113 293,113 293,101 568,101" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="579,101 567,106.34 567,95.66"/>
+<text x="462" y="91.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">整改措施</text>
+</g>
+<g aria-label="老人 → 4.1 投诉内容">
+<polyline fill="none" points="268,45 293,45 293,55 568,55" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="268,45 293,45 293,55 568,55" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="579,55 567,60.34 567,49.66"/>
+<text x="436" y="45.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">投诉内容</text>
+</g>
+<g aria-label="4.1 → 服务机构 投诉转办">
+<polyline fill="none" points="579,147 279,147" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="579,147 279,147" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="268,147 280,141.66 280,152.34"/>
+<text x="462" y="137.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">投诉转办</text>
+</g>
+<g aria-label="家属 → 4.1 代提交投诉">
+<polyline fill="none" points="268,238 568,238" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="268,238 568,238" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="579,238 567,243.34 567,232.66"/>
+<text x="462" y="228.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">代提交投诉</text>
+</g>
+<g aria-label="家属 → 4.2 回访结论">
+<polyline fill="none" points="268,365 568,365" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="268,365 568,365" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="579,365 567,370.34 567,359.66"/>
+<text x="462" y="355.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">回访结论</text>
+</g>
+<g aria-label="4.2 → 家属 回访请求">
+<polyline fill="none" points="579,408 279,408" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="579,408 279,408" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="268,408 280,402.66 280,413.34"/>
+<text x="462" y="398.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">回访请求</text>
+</g>
+<g aria-label="5.1 → 街道 补贴资格审核申请">
+<polyline fill="none" points="579,774 279,774" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="579,774 279,774" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="268,774 280,768.66 280,779.34"/>
+<text x="449" y="764.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">补贴资格审核申请</text>
+</g>
+<g aria-label="街道 → 5.1 资格审核与核定金额">
+<polyline fill="none" points="268,817 568,817" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="268,817 568,817" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="579,817 567,822.34 567,811.66"/>
+<text x="423.5" y="807.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">资格审核与核定金额</text>
+</g>
+<g aria-label="街道 → 5.1 补贴核销结果">
+<polyline fill="none" points="268,860 568,860" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="268,860 568,860" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="579,860 567,865.34 567,854.66"/>
+<text x="423.5" y="850.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">补贴核销结果</text>
+</g>
+<g aria-label="D10 服务记录">
+<rect x="1088" y="37" width="172" height="46" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="1088" y="37" width="51" height="46" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="1113.5" y="67.00" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D10</text>
+<text x="1199.5" y="67.56" text-anchor="middle" font-size="21" fill="#075D58" font-weight="700">服务记录</text>
+</g>
+<g aria-label="D7 服务工单">
+<rect x="1088" y="96.5" width="172" height="82" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="1088" y="96.5" width="51" height="82" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="1113.5" y="144.50" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D7</text>
+<text x="1199.5" y="145.06" text-anchor="middle" font-size="21" fill="#075D58" font-weight="700">服务工单</text>
+</g>
+<g aria-label="D14 投诉单">
+<rect x="1088" y="194.5" width="172" height="268" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="1088" y="194.5" width="51" height="268" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="1113.5" y="335.50" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D14</text>
+<text x="1199.5" y="336.06" text-anchor="middle" font-size="21" fill="#075D58" font-weight="700">投诉单</text>
+</g>
+<g aria-label="D15 回访记录">
+<rect x="1088" y="483.5" width="172" height="114" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="1088" y="483.5" width="51" height="114" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="1113.5" y="547.50" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D15</text>
+<text x="1199.5" y="548.06" text-anchor="middle" font-size="21" fill="#075D58" font-weight="700">回访记录</text>
+</g>
+<g aria-label="D5 服务项目">
+<rect x="1088" y="698" width="172" height="46" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="1088" y="698" width="51" height="46" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="1113.5" y="728.00" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D5</text>
+<text x="1199.5" y="728.56" text-anchor="middle" font-size="21" fill="#075D58" font-weight="700">服务项目</text>
+</g>
+<g aria-label="D16 结算单">
+<rect x="1088" y="760.5" width="172" height="138" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="1088" y="760.5" width="51" height="138" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="1113.5" y="836.50" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D16</text>
+<text x="1199.5" y="837.06" text-anchor="middle" font-size="21" fill="#075D58" font-weight="700">结算单</text>
+</g>
+<g aria-label="D17 补贴记录">
+<rect x="1088" y="916.5" width="172" height="100" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="1088" y="916.5" width="51" height="100" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="1113.5" y="973.50" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D17</text>
+<text x="1199.5" y="974.06" text-anchor="middle" font-size="21" fill="#075D58" font-weight="700">补贴记录</text>
+</g>
+<g aria-label="D13 预警事件">
+<rect x="1088" y="1228" width="172" height="46" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="1088" y="1228" width="51" height="46" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="1113.5" y="1258.00" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D13</text>
+<text x="1199.5" y="1258.56" text-anchor="middle" font-size="21" fill="#075D58" font-weight="700">预警事件</text>
+</g>
+<g aria-label="D18 评价">
+<rect x="1088" y="1294" width="172" height="46" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="1088" y="1294" width="51" height="46" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="1113.5" y="1324.00" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D18</text>
+<text x="1199.5" y="1324.56" text-anchor="middle" font-size="21" fill="#075D58" font-weight="700">评价</text>
+</g>
+<g aria-label="D15 → 6.1 回访数据">
+<polyline fill="none" points="1260,584 1284,584 1284,1135 788,1135" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1260,584 1284,584 1284,1135 788,1135" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="777,1135 789,1129.66 789,1140.34"/>
+<text x="932.5" y="1125.56" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">回访数据</text>
+</g>
+<g aria-label="D14 → 6.1 投诉数据">
+<polyline fill="none" points="1260,449 1299,449 1299,1178 788,1178" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1260,449 1299,449 1299,1178 788,1178" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="777,1178 789,1172.66 789,1183.34"/>
+<text x="932.5" y="1168.56" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">投诉数据</text>
+</g>
+<g aria-label="D7 → 6.1 工单数据">
+<polyline fill="none" points="1260,165 1314,165 1314,1221 788,1221" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1260,165 1314,165 1314,1221 788,1221" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="777,1221 789,1215.66 789,1226.34"/>
+<text x="932.5" y="1211.56" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">工单数据</text>
+</g>
+<g aria-label="D7 → 5.1 已完成工单与确认信息">
+<polyline fill="none" points="1088,139 1050,139 1050,688 788,688" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1088,139 1050,139 1050,688 788,688" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="777,688 789,682.66 789,693.34"/>
+<text x="913.5" y="678.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">已完成工单与确认信息</text>
+</g>
+<g aria-label="D16 → 6.1 结算数据">
+<polyline fill="none" points="1088,885 1050,885 1050,1049 788,1049" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1088,885 1050,885 1050,1049 788,1049" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="777,1049 789,1043.66 789,1054.34"/>
+<text x="913.5" y="1039.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">结算数据</text>
+</g>
+<g aria-label="D17 → 6.1 补贴数据">
+<polyline fill="none" points="1088,1003 1063,1003 1063,1092 788,1092" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1088,1003 1063,1003 1063,1092 788,1092" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="777,1092 789,1086.66 789,1097.34"/>
+<text x="920" y="1082.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">补贴数据</text>
+</g>
+<g aria-label="D14 → 4.1 已有投诉单">
+<polyline fill="none" points="1088,208 1063,208 1063,174 788,174" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1088,208 1063,208 1063,174 788,174" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="777,174 789,168.66 789,179.34"/>
+<text x="913.5" y="164.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">已有投诉单</text>
+</g>
+<g aria-label="D17 → 5.1 已有补贴信息">
+<polyline fill="none" points="1088,930 1063,930 1063,903 788,903" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1088,930 1063,930 1063,903 788,903" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="777,903 789,897.66 789,908.34"/>
+<text x="913.5" y="893.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">已有补贴信息</text>
+</g>
+<g aria-label="5.1 → D17 补贴记录">
+<polyline fill="none" points="777,946 1063,946 1063,972 1077,972" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="777,946 1063,946 1063,972 1077,972" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="1088,972 1076,977.34 1076,966.66"/>
+<text x="913.5" y="936.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">补贴记录</text>
+</g>
+<g aria-label="4.1 → D14 投诉单">
+<polyline fill="none" points="777,228 1063,228 1063,249 1077,249" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="777,228 1063,228 1063,249 1077,249" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="1088,249 1076,254.34 1076,243.66"/>
+<text x="913.5" y="218.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">投诉单</text>
+</g>
+<g aria-label="D13 → 6.1 预警数据">
+<polyline fill="none" points="1088,1251 1063,1251 1063,1264 788,1264" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1088,1251 1063,1251 1063,1264 788,1264" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="777,1264 789,1258.66 789,1269.34"/>
+<text x="920" y="1254.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">预警数据</text>
+</g>
+<g aria-label="D5 → 5.1 标准价格与补贴比例">
+<polyline fill="none" points="1088,721 1063,721 1063,731 788,731" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1088,721 1063,721 1063,731 788,731" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="777,731 789,725.66 789,736.34"/>
+<text x="920" y="721.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">标准价格与补贴比例</text>
+</g>
+<g aria-label="D18 → 6.1 评价数据">
+<polyline fill="none" points="1088,1317 1063,1317 1063,1307 788,1307" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1088,1317 1063,1317 1063,1307 788,1307" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="777,1307 789,1301.66 789,1312.34"/>
+<text x="920" y="1297.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">评价数据</text>
+</g>
+<g aria-label="D10 → 4.1 服务记录与照片">
+<polyline fill="none" points="1088,60 788,60" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1088,60 788,60" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="777,60 789,54.66 789,65.34"/>
+<text x="932.5" y="50.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">服务记录与照片</text>
+</g>
+<g aria-label="D7 → 4.1 服务工单">
+<polyline fill="none" points="1088,110 788,110" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1088,110 788,110" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="777,110 789,104.66 789,115.34"/>
+<text x="932.5" y="100.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">服务工单</text>
+</g>
+<g aria-label="D14 → 4.2 投诉单">
+<polyline fill="none" points="1088,365 788,365" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1088,365 788,365" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="777,365 789,359.66 789,370.34"/>
+<text x="913.5" y="355.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">投诉单</text>
+</g>
+<g aria-label="4.2 → D14 投诉状态（已结案）">
+<polyline fill="none" points="777,421 1077,421" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="777,421 1077,421" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="1088,421 1076,426.34 1076,415.66"/>
+<text x="913.5" y="411.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">投诉状态（已结案）</text>
+</g>
+<g aria-label="D15 → 4.2 已有回访记录">
+<polyline fill="none" points="1088,497 788,497" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1088,497 788,497" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="777,497 789,491.66 789,502.34"/>
+<text x="913.5" y="487.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">已有回访记录</text>
+</g>
+<g aria-label="4.2 → D15 回访记录">
+<polyline fill="none" points="777,552 1077,552" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="777,552 1077,552" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="1088,552 1076,557.34 1076,546.66"/>
+<text x="913.5" y="542.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">回访记录</text>
+</g>
+<g aria-label="D16 → 5.1 已有结算信息">
+<polyline fill="none" points="1088,774 788,774" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1088,774 788,774" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="777,774 789,768.66 789,779.34"/>
+<text x="932.5" y="764.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">已有结算信息</text>
+</g>
+<g aria-label="5.1 → D16 结算单（金额与自付）">
+<polyline fill="none" points="777,817 1077,817" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="777,817 1077,817" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="1088,817 1076,822.34 1076,811.66"/>
+<text x="932.5" y="807.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">结算单（金额与自付）</text>
+</g>
+<g aria-label="5.1 → D16 支付流水号与核销状态">
+<polyline fill="none" points="777,860 1077,860" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="777,860 1077,860" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="1088,860 1076,865.34 1076,854.66"/>
+<text x="932.5" y="850.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">支付流水号与核销状态</text>
+</g>
+</svg>

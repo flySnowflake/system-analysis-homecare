@@ -1,0 +1,466 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2052" height="1285" viewBox="0 0 2052 1285" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>基于键的数据模型</title>
+<rect x="0" y="0" width="2052" height="1285" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<g id="R01" aria-label="E01 1 拥有 N E06">
+<polyline points="106,484 24,484 24,1110 106,1110" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="106,484 92,477.84 92,490.16" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="64.995" y="471.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="75" y="492.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="77.995" y="1097.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="88" y="1118.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R02" aria-label="E01 1 监护 N E02">
+<polyline points="386,484 489,484" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="386,484 400,490.16 400,477.84" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="406.995" y="471.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="417" y="492.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="460.995" y="471.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="471" y="492.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R03" aria-label="E01 1 预约 N E07">
+<polyline points="304,417 304,252 910,252 910,381" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="304,417 310.16,403 297.84,403" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="293.995" y="373.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="304" y="394.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="899.995" y="350.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="910" y="371.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R04" aria-label="E02 1 代办 N E07">
+<polyline points="769,484 872,484" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="769,484 783,490.16 783,477.84" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="789.995" y="471.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="800" y="492.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="843.995" y="471.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="854" y="492.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R05" aria-label="E04 1 隶属 N E03">
+<polyline points="1255,1110 918,1110" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="1255,1110 1241,1103.84 1241,1116.16" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="1213.99" y="1097.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1224" y="1118.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="925.995" y="1097.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="936" y="1118.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R06" aria-label="E03 1 评估 N E06">
+<polyline points="638,1110 386,1110" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="638,1110 624,1103.84 624,1116.16" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="596.995" y="1097.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="607" y="1118.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="393.995" y="1097.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="404" y="1118.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R07" aria-label="E05 1 选用 N E07">
+<polyline points="1395,190 1395,252 1056,252 1056,381" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="1395,190 1388.84,204 1401.16,204" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="1384.99" y="208.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1395" y="229.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="1045.99" y="350.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1056" y="371.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R08" aria-label="E07 1 派发 N E08">
+<polyline points="1057,587 1057,710" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="1057,587 1050.84,601 1063.16,601" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="1046.99" y="605.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1057" y="626.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="1046.99" y="679.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1057" y="700.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R09" aria-label="E03 1 指派 N E08">
+<polyline points="855,1043 855,965 1012,965 1012,916" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="855,1043 861.16,1029 848.84,1029" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="844.995" y="999.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="855" y="1020.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="1002" y="921.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1012" y="942.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R10" aria-label="E04 1 承接 N E08">
+<polyline points="1335,1043 1335,965 1203.5,965 1203.5,813 1152,813" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="1335,1043 1341.16,1029 1328.84,1029" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="1324.99" y="999.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1335" y="1020.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="1159.99" y="800.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1170" y="821.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R11" aria-label="E07 1 签到 N E09">
+<polyline points="872,552 820.5,552 820.5,628 246,628 246,728" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="872,552 858,545.84 858,558.16" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="830.995" y="539.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="841" y="560.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="235.995" y="697.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="246" y="718.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R12" aria-label="E03 1 执行 N E09">
+<polyline points="701,1043 701,965 246,965 246,898" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="701,1043 707.16,1029 694.84,1029" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="690.995" y="999.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="701" y="1020.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="235.995" y="903.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="246" y="924.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R13" aria-label="E07 1 记录 1 E10">
+<polyline points="936,587 936,658 629,658 629,728" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="936,587 929.84,601 942.16,601" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="925.995" y="605.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="936" y="626.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="618.995" y="697.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="629" y="718.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+</g>
+<g id="R14" aria-label="E09 1 对应 1 E10">
+<polyline points="386,813 489,813" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="386,813 400,819.16 400,806.84" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="406.995" y="800.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="417" y="821.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="460.995" y="800.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="471" y="821.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+</g>
+<g id="R15" aria-label="E01 1 建档 1 E11">
+<polyline points="188,417 188,190" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="188,417 194.16,403 181.84,403" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="177.995" y="373.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="188" y="394.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="177.995" y="195.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="188" y="216.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+</g>
+<g id="R16" aria-label="E11 1 采样 N E12">
+<polyline points="386,123 489,123" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="386,123 400,129.16 400,116.84" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="406.995" y="110.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="417" y="131.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="460.995" y="110.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="471" y="131.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R17" aria-label="E12 1 触发 N E13">
+<polyline points="769,123 872,123" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="769,123 783,129.16 783,116.84" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="789.995" y="110.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="800" y="131.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="843.995" y="110.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="854" y="131.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R18" aria-label="E07 1 触发 N E13">
+<polyline points="983,381 983,208" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="983,381 989.16,367 976.84,367" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="972.995" y="337.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="983" y="358.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="972.995" y="213.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="983" y="234.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R19" aria-label="E07 1 投诉 N E14">
+<polyline points="1152,484 1255,484" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="1152,484 1166,490.16 1166,477.84" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="1172.99" y="471.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1183" y="492.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="1226.99" y="471.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1237" y="492.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R20" aria-label="E04 1 处理 N E14">
+<polyline points="1535,1068 1579.29,1068 1579.29,484 1535,484" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="1535,1068 1549,1074.16 1549,1061.84" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="1555.99" y="1055.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1566" y="1076.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="1542.99" y="471.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1553" y="492.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R21" aria-label="E14 1 回访 N E15">
+<polyline points="1395,569 1395,746" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="1395,569 1388.84,583 1401.16,583" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="1384.99" y="587.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1395" y="608.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="1384.99" y="715.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1395" y="736.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R22" aria-label="E07 1 结算 1 E16">
+<polyline points="1152,414 1203.5,414 1203.5,327 1778,327 1778,399" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="1152,414 1166,420.16 1166,407.84" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="1172.99" y="401.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1183" y="422.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="1767.99" y="368.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1778" y="389.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+</g>
+<g id="R23" aria-label="E04 1 服务 N E16">
+<polyline points="1535,1110 1601.95,1110 1601.95,484 1638,484" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="1535,1110 1549,1116.16 1549,1103.84" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="1555.99" y="1097.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1566" y="1118.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="1609.99" y="471.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1620" y="492.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R24" aria-label="E16 1 核销 1 E17">
+<polyline points="1778,569 1778,746" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="1778,569 1771.84,583 1784.16,583" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="1767.99" y="587.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1778" y="608.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="1767.99" y="715.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1778" y="736.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+</g>
+<g id="R25" aria-label="E07 1 评价 0..1 E18">
+<polyline points="1122,381 1122,290 1586.5,290 1586.5,191 2027,191 2027,1110 1918,1110" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="1122,381 1128.16,367 1115.84,367" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="1111.99" y="337.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1122" y="358.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="1933.12" y="1097.12" width="45.77" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1956" y="1118.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">0..1</text>
+</g>
+<g id="legend">
+<text x="1675" y="80.75" text-anchor="middle" font-size="25" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">PK</text>
+<text x="1734" y="81.36" text-anchor="middle" font-size="26" font-weight="400" fill="#153657">主键</text>
+<text x="1821" y="80.75" text-anchor="middle" font-size="25" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="1880" y="81.36" text-anchor="middle" font-size="26" font-weight="400" fill="#153657">外键</text>
+<polyline points="1649,97 1915,97" stroke="#CAD7E0" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<polyline points="1661,129 1716,129" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="1716,129 1702,123 1702,135" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<text x="1824" y="138" text-anchor="middle" font-size="25" font-weight="400" fill="#47667F">外键指向主键</text>
+</g>
+<g id="R26" aria-label="E03 1 被评 N E18">
+<polyline points="778,1177 778,1262 1778,1262 1778,1213" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="778,1177 771.84,1191 784.16,1191" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="767.995" y="1195.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="778" y="1216.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="1767.99" y="1218.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1778" y="1239.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="R27" aria-label="E04 1 被评 N E18">
+<polyline points="1535,1152 1638,1152" stroke="#47667F" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<polygon points="1535,1152 1549,1158.16 1549,1145.84" stroke="#47667F" stroke-width="1" fill="#47667F" stroke-linejoin="round"/>
+<rect x="1555.99" y="1139.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1566" y="1160.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">1</text>
+<rect x="1609.99" y="1139.12" width="20.01" height="25.76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="1620" y="1160.05" text-anchor="middle" font-size="23" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">N</text>
+</g>
+<g id="E01" aria-label="E01 老人">
+<rect x="106" y="417" width="280" height="134" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<rect x="106" y="417" width="280" height="50" rx="0" fill="#ECF4FE" stroke="none" stroke-width="3"/>
+<polyline points="106,467 386,467" stroke="#B6CADC" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<text x="119" y="450.4" text-anchor="start" font-size="24" font-weight="700" fill="#235E9C" font-family="Arial, Microsoft YaHei, sans-serif">E01</text>
+<text x="178" y="451.36" text-anchor="start" font-size="26" font-weight="700" fill="#235E9C">老人</text>
+<text x="135" y="498.35" text-anchor="middle" font-size="21" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">PK</text>
+<text x="162" y="499.75" text-anchor="start" font-size="25" font-weight="400" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">elder_id</text>
+<text x="162" y="536" text-anchor="start" font-size="25" font-weight="400" fill="#47667F">无外键</text>
+<rect x="106" y="417" width="280" height="134" rx="2" fill="none" stroke="#235E9C" stroke-width="3"/>
+</g>
+<g id="E02" aria-label="E02 家属（监护人）">
+<rect x="489" y="417" width="280" height="134" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<rect x="489" y="417" width="280" height="50" rx="0" fill="#ECF4FE" stroke="none" stroke-width="3"/>
+<polyline points="489,467 769,467" stroke="#B6CADC" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<text x="502" y="450.4" text-anchor="start" font-size="24" font-weight="700" fill="#235E9C" font-family="Arial, Microsoft YaHei, sans-serif">E02</text>
+<text x="561" y="451.36" text-anchor="start" font-size="26" font-weight="700" fill="#235E9C">家属（监护人）</text>
+<text x="518" y="498.35" text-anchor="middle" font-size="21" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">PK</text>
+<text x="545" y="499.75" text-anchor="start" font-size="25" font-weight="400" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">guardian_id</text>
+<text x="518" y="534.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="545" y="535.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">elder_id</text>
+<rect x="489" y="417" width="280" height="134" rx="2" fill="none" stroke="#235E9C" stroke-width="3"/>
+</g>
+<g id="E03" aria-label="E03 服务人员">
+<rect x="638" y="1043" width="280" height="134" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<rect x="638" y="1043" width="280" height="50" rx="0" fill="#ECF4FE" stroke="none" stroke-width="3"/>
+<polyline points="638,1093 918,1093" stroke="#B6CADC" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<text x="651" y="1076.4" text-anchor="start" font-size="24" font-weight="700" fill="#235E9C" font-family="Arial, Microsoft YaHei, sans-serif">E03</text>
+<text x="710" y="1077.36" text-anchor="start" font-size="26" font-weight="700" fill="#235E9C">服务人员</text>
+<text x="667" y="1124.35" text-anchor="middle" font-size="21" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">PK</text>
+<text x="694" y="1125.75" text-anchor="start" font-size="25" font-weight="400" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">staff_id</text>
+<text x="667" y="1160.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="694" y="1161.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">org_id</text>
+<rect x="638" y="1043" width="280" height="134" rx="2" fill="none" stroke="#235E9C" stroke-width="3"/>
+</g>
+<g id="E04" aria-label="E04 服务机构">
+<rect x="1255" y="1043" width="280" height="134" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<rect x="1255" y="1043" width="280" height="50" rx="0" fill="#ECF4FE" stroke="none" stroke-width="3"/>
+<polyline points="1255,1093 1535,1093" stroke="#B6CADC" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<text x="1268" y="1076.4" text-anchor="start" font-size="24" font-weight="700" fill="#235E9C" font-family="Arial, Microsoft YaHei, sans-serif">E04</text>
+<text x="1327" y="1077.36" text-anchor="start" font-size="26" font-weight="700" fill="#235E9C">服务机构</text>
+<text x="1284" y="1124.35" text-anchor="middle" font-size="21" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">PK</text>
+<text x="1311" y="1125.75" text-anchor="start" font-size="25" font-weight="400" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">org_id</text>
+<text x="1311" y="1162" text-anchor="start" font-size="25" font-weight="400" fill="#47667F">无外键</text>
+<rect x="1255" y="1043" width="280" height="134" rx="2" fill="none" stroke="#235E9C" stroke-width="3"/>
+</g>
+<g id="E05" aria-label="E05 服务项目">
+<rect x="1255" y="56" width="280" height="134" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<rect x="1255" y="56" width="280" height="50" rx="0" fill="#EFF4F8" stroke="none" stroke-width="3"/>
+<polyline points="1255,106 1535,106" stroke="#B6CADC" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<text x="1268" y="89.4" text-anchor="start" font-size="24" font-weight="700" fill="#47667F" font-family="Arial, Microsoft YaHei, sans-serif">E05</text>
+<text x="1327" y="90.36" text-anchor="start" font-size="26" font-weight="700" fill="#47667F">服务项目</text>
+<text x="1284" y="137.35" text-anchor="middle" font-size="21" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">PK</text>
+<text x="1311" y="138.75" text-anchor="start" font-size="25" font-weight="400" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">item_id</text>
+<text x="1311" y="175" text-anchor="start" font-size="25" font-weight="400" fill="#47667F">无外键</text>
+<rect x="1255" y="56" width="280" height="134" rx="2" fill="none" stroke="#47667F" stroke-width="3"/>
+</g>
+<g id="E06" aria-label="E06 能力评估">
+<rect x="106" y="1025" width="280" height="170" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<rect x="106" y="1025" width="280" height="50" rx="0" fill="#E9F1F9" stroke="none" stroke-width="3"/>
+<polyline points="106,1075 386,1075" stroke="#B6CADC" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<text x="119" y="1058.4" text-anchor="start" font-size="24" font-weight="700" fill="#153657" font-family="Arial, Microsoft YaHei, sans-serif">E06</text>
+<text x="178" y="1059.36" text-anchor="start" font-size="26" font-weight="700" fill="#153657">能力评估</text>
+<text x="135" y="1106.35" text-anchor="middle" font-size="21" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">PK</text>
+<text x="162" y="1107.75" text-anchor="start" font-size="25" font-weight="400" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">assessment_id</text>
+<text x="135" y="1142.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="162" y="1143.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">elder_id</text>
+<text x="135" y="1178.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="162" y="1179.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">assessor_id</text>
+<rect x="106" y="1025" width="280" height="170" rx="2" fill="none" stroke="#153657" stroke-width="3"/>
+</g>
+<g id="E07" aria-label="E07 服务工单">
+<rect x="872" y="381" width="280" height="206" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<rect x="872" y="381" width="280" height="50" rx="0" fill="#153657" stroke="none" stroke-width="3"/>
+<polyline points="872,431 1152,431" stroke="#B6CADC" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<text x="885" y="414.4" text-anchor="start" font-size="24" font-weight="700" fill="#FFFFFF" font-family="Arial, Microsoft YaHei, sans-serif">E07</text>
+<text x="944" y="415.36" text-anchor="start" font-size="26" font-weight="700" fill="#FFFFFF">服务工单</text>
+<text x="901" y="462.35" text-anchor="middle" font-size="21" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">PK</text>
+<text x="928" y="463.75" text-anchor="start" font-size="25" font-weight="400" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">work_order_no</text>
+<text x="901" y="498.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="928" y="499.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">elder_id</text>
+<text x="901" y="534.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="928" y="535.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">guardian_id</text>
+<text x="901" y="570.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="928" y="571.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">item_id</text>
+<rect x="872" y="381" width="280" height="206" rx="2" fill="none" stroke="#153657" stroke-width="4"/>
+</g>
+<g id="E08" aria-label="E08 派单记录">
+<rect x="872" y="710" width="280" height="206" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<rect x="872" y="710" width="280" height="50" rx="0" fill="#E9F1F9" stroke="none" stroke-width="3"/>
+<polyline points="872,760 1152,760" stroke="#B6CADC" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<text x="885" y="743.4" text-anchor="start" font-size="24" font-weight="700" fill="#153657" font-family="Arial, Microsoft YaHei, sans-serif">E08</text>
+<text x="944" y="744.36" text-anchor="start" font-size="26" font-weight="700" fill="#153657">派单记录</text>
+<text x="901" y="791.35" text-anchor="middle" font-size="21" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">PK</text>
+<text x="928" y="792.75" text-anchor="start" font-size="25" font-weight="400" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">dispatch_id</text>
+<text x="901" y="827.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="928" y="828.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">work_order_no</text>
+<text x="901" y="863.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="928" y="864.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">org_id</text>
+<text x="901" y="899.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="928" y="900.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">staff_id</text>
+<rect x="872" y="710" width="280" height="206" rx="2" fill="none" stroke="#153657" stroke-width="3"/>
+</g>
+<g id="E09" aria-label="E09 签到记录">
+<rect x="106" y="728" width="280" height="170" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<rect x="106" y="728" width="280" height="50" rx="0" fill="#E9F1F9" stroke="none" stroke-width="3"/>
+<polyline points="106,778 386,778" stroke="#B6CADC" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<text x="119" y="761.4" text-anchor="start" font-size="24" font-weight="700" fill="#153657" font-family="Arial, Microsoft YaHei, sans-serif">E09</text>
+<text x="178" y="762.36" text-anchor="start" font-size="26" font-weight="700" fill="#153657">签到记录</text>
+<text x="135" y="809.35" text-anchor="middle" font-size="21" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">PK</text>
+<text x="162" y="810.75" text-anchor="start" font-size="25" font-weight="400" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">checkin_id</text>
+<text x="135" y="845.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="162" y="846.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">work_order_no</text>
+<text x="135" y="881.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="162" y="882.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">staff_id</text>
+<rect x="106" y="728" width="280" height="170" rx="2" fill="none" stroke="#153657" stroke-width="3"/>
+</g>
+<g id="E10" aria-label="E10 服务记录">
+<rect x="489" y="728" width="280" height="170" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<rect x="489" y="728" width="280" height="50" rx="0" fill="#E9F1F9" stroke="none" stroke-width="3"/>
+<polyline points="489,778 769,778" stroke="#B6CADC" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<text x="502" y="761.4" text-anchor="start" font-size="24" font-weight="700" fill="#153657" font-family="Arial, Microsoft YaHei, sans-serif">E10</text>
+<text x="561" y="762.36" text-anchor="start" font-size="26" font-weight="700" fill="#153657">服务记录</text>
+<text x="518" y="809.35" text-anchor="middle" font-size="21" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">PK</text>
+<text x="545" y="810.75" text-anchor="start" font-size="25" font-weight="400" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">service_record_id</text>
+<text x="518" y="845.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="545" y="846.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">work_order_no</text>
+<text x="518" y="881.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="545" y="882.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">checkin_id</text>
+<rect x="489" y="728" width="280" height="170" rx="2" fill="none" stroke="#153657" stroke-width="3"/>
+</g>
+<g id="E11" aria-label="E11 健康档案">
+<rect x="106" y="56" width="280" height="134" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<rect x="106" y="56" width="280" height="50" rx="0" fill="#EAF8F5" stroke="none" stroke-width="3"/>
+<polyline points="106,106 386,106" stroke="#B6CADC" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<text x="119" y="89.4" text-anchor="start" font-size="24" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">E11</text>
+<text x="178" y="90.36" text-anchor="start" font-size="26" font-weight="700" fill="#08776F">健康档案</text>
+<text x="135" y="137.35" text-anchor="middle" font-size="21" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">PK</text>
+<text x="162" y="138.75" text-anchor="start" font-size="25" font-weight="400" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">health_record_id</text>
+<text x="135" y="173.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="162" y="174.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">elder_id</text>
+<rect x="106" y="56" width="280" height="134" rx="2" fill="none" stroke="#08776F" stroke-width="3"/>
+</g>
+<g id="E12" aria-label="E12 健康指标">
+<rect x="489" y="56" width="280" height="134" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<rect x="489" y="56" width="280" height="50" rx="0" fill="#EAF8F5" stroke="none" stroke-width="3"/>
+<polyline points="489,106 769,106" stroke="#B6CADC" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<text x="502" y="89.4" text-anchor="start" font-size="24" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">E12</text>
+<text x="561" y="90.36" text-anchor="start" font-size="26" font-weight="700" fill="#08776F">健康指标</text>
+<text x="518" y="137.35" text-anchor="middle" font-size="21" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">PK</text>
+<text x="545" y="138.75" text-anchor="start" font-size="25" font-weight="400" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">indicator_id</text>
+<text x="518" y="173.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="545" y="174.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">health_record_id</text>
+<rect x="489" y="56" width="280" height="134" rx="2" fill="none" stroke="#08776F" stroke-width="3"/>
+</g>
+<g id="E13" aria-label="E13 预警事件">
+<rect x="872" y="38" width="280" height="170" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<rect x="872" y="38" width="280" height="50" rx="0" fill="#EAF8F5" stroke="none" stroke-width="3"/>
+<polyline points="872,88 1152,88" stroke="#B6CADC" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<text x="885" y="71.4" text-anchor="start" font-size="24" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">E13</text>
+<text x="944" y="72.36" text-anchor="start" font-size="26" font-weight="700" fill="#08776F">预警事件</text>
+<text x="901" y="119.35" text-anchor="middle" font-size="21" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">PK</text>
+<text x="928" y="120.75" text-anchor="start" font-size="25" font-weight="400" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">alert_id</text>
+<text x="901" y="155.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="928" y="156.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">indicator_id</text>
+<text x="901" y="191.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="928" y="192.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">work_order_no</text>
+<rect x="872" y="38" width="280" height="170" rx="2" fill="none" stroke="#08776F" stroke-width="3"/>
+</g>
+<g id="E14" aria-label="E14 投诉单">
+<rect x="1255" y="399" width="280" height="170" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<rect x="1255" y="399" width="280" height="50" rx="0" fill="#FFF5E8" stroke="none" stroke-width="3"/>
+<polyline points="1255,449 1535,449" stroke="#B6CADC" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<text x="1268" y="432.4" text-anchor="start" font-size="24" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">E14</text>
+<text x="1327" y="433.36" text-anchor="start" font-size="26" font-weight="700" fill="#9B5513">投诉单</text>
+<text x="1284" y="480.35" text-anchor="middle" font-size="21" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">PK</text>
+<text x="1311" y="481.75" text-anchor="start" font-size="25" font-weight="400" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">complaint_id</text>
+<text x="1284" y="516.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="1311" y="517.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">work_order_no</text>
+<text x="1284" y="552.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="1311" y="553.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">handle_org_id</text>
+<rect x="1255" y="399" width="280" height="170" rx="2" fill="none" stroke="#9B5513" stroke-width="3"/>
+</g>
+<g id="E15" aria-label="E15 回访记录">
+<rect x="1255" y="746" width="280" height="134" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<rect x="1255" y="746" width="280" height="50" rx="0" fill="#FFF5E8" stroke="none" stroke-width="3"/>
+<polyline points="1255,796 1535,796" stroke="#B6CADC" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<text x="1268" y="779.4" text-anchor="start" font-size="24" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">E15</text>
+<text x="1327" y="780.36" text-anchor="start" font-size="26" font-weight="700" fill="#9B5513">回访记录</text>
+<text x="1284" y="827.35" text-anchor="middle" font-size="21" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">PK</text>
+<text x="1311" y="828.75" text-anchor="start" font-size="25" font-weight="400" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">followup_id</text>
+<text x="1284" y="863.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="1311" y="864.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">complaint_id</text>
+<rect x="1255" y="746" width="280" height="134" rx="2" fill="none" stroke="#9B5513" stroke-width="3"/>
+</g>
+<g id="E16" aria-label="E16 结算单">
+<rect x="1638" y="399" width="280" height="170" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<rect x="1638" y="399" width="280" height="50" rx="0" fill="#FFF5E8" stroke="none" stroke-width="3"/>
+<polyline points="1638,449 1918,449" stroke="#B6CADC" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<text x="1651" y="432.4" text-anchor="start" font-size="24" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">E16</text>
+<text x="1710" y="433.36" text-anchor="start" font-size="26" font-weight="700" fill="#9B5513">结算单</text>
+<text x="1667" y="480.35" text-anchor="middle" font-size="21" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">PK</text>
+<text x="1694" y="481.75" text-anchor="start" font-size="25" font-weight="400" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">settlement_no</text>
+<text x="1667" y="516.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="1694" y="517.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">work_order_no</text>
+<text x="1667" y="552.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="1694" y="553.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">org_id</text>
+<rect x="1638" y="399" width="280" height="170" rx="2" fill="none" stroke="#9B5513" stroke-width="3"/>
+</g>
+<g id="E17" aria-label="E17 补贴记录">
+<rect x="1638" y="746" width="280" height="134" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<rect x="1638" y="746" width="280" height="50" rx="0" fill="#FFF5E8" stroke="none" stroke-width="3"/>
+<polyline points="1638,796 1918,796" stroke="#B6CADC" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<text x="1651" y="779.4" text-anchor="start" font-size="24" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">E17</text>
+<text x="1710" y="780.36" text-anchor="start" font-size="26" font-weight="700" fill="#9B5513">补贴记录</text>
+<text x="1667" y="827.35" text-anchor="middle" font-size="21" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">PK</text>
+<text x="1694" y="828.75" text-anchor="start" font-size="25" font-weight="400" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">subsidy_id</text>
+<text x="1667" y="863.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="1694" y="864.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">settlement_no</text>
+<rect x="1638" y="746" width="280" height="134" rx="2" fill="none" stroke="#9B5513" stroke-width="3"/>
+</g>
+<g id="E18" aria-label="E18 评价">
+<rect x="1638" y="1007" width="280" height="206" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<rect x="1638" y="1007" width="280" height="50" rx="0" fill="#FFF5E8" stroke="none" stroke-width="3"/>
+<polyline points="1638,1057 1918,1057" stroke="#B6CADC" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+<text x="1651" y="1040.4" text-anchor="start" font-size="24" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">E18</text>
+<text x="1710" y="1041.36" text-anchor="start" font-size="26" font-weight="700" fill="#9B5513">评价</text>
+<text x="1667" y="1088.35" text-anchor="middle" font-size="21" font-weight="700" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">PK</text>
+<text x="1694" y="1089.75" text-anchor="start" font-size="25" font-weight="400" fill="#9B5513" font-family="Arial, Microsoft YaHei, sans-serif">evaluation_id</text>
+<text x="1667" y="1124.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="1694" y="1125.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">work_order_no</text>
+<text x="1667" y="1160.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="1694" y="1161.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">staff_id</text>
+<text x="1667" y="1196.35" text-anchor="middle" font-size="21" font-weight="700" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">FK</text>
+<text x="1694" y="1197.75" text-anchor="start" font-size="25" font-weight="400" fill="#08776F" font-family="Arial, Microsoft YaHei, sans-serif">org_id</text>
+<rect x="1638" y="1007" width="280" height="206" rx="2" fill="none" stroke="#9B5513" stroke-width="3"/>
+</g>
+</svg>
