@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="510" viewBox="0 0 1130 510" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>工单派单与改派</title>
+<rect x="0" y="0" width="1130" height="510" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2.3"/>
+<g aria-label="2.1 工单派单与改派">
+<rect x="459" y="48" width="213" height="347" fill="#EDF5FE" rx="18" stroke="#235E9C" stroke-width="2.7"/>
+<text x="565.5" y="189.80" text-anchor="middle" font-size="35" fill="#235E9C" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">2.1</text>
+<polyline fill="none" points="529.5,211.5 601.5,211.5" stroke-width="2.2" stroke="#83A9CA" stroke-linejoin="round"/>
+<text x="565.5" y="249.57" text-anchor="middle" font-size="27" fill="#153657" font-weight="700">工单派单与改派</text>
+</g>
+<g aria-label="服务机构">
+<rect x="15" y="90" width="168" height="86" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="99" y="142.36" text-anchor="middle" font-size="26" fill="#153657" font-weight="700">服务机构</text>
+</g>
+<g aria-label="服务机构 → 2.1 接单确认或拒单原因">
+<polyline fill="none" points="183,111 446,111" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="459,111 445,117.23 445,104.77"/>
+<text x="321" y="101.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">接单确认或拒单原因</text>
+</g>
+<g aria-label="2.1 → 服务机构 派单通知">
+<polyline fill="none" points="459,155 196,155" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="183,155 197,148.77 197,161.23"/>
+<text x="321" y="145.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">派单通知</text>
+</g>
+<g aria-label="服务人员">
+<rect x="15" y="267" width="168" height="86" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="99" y="319.36" text-anchor="middle" font-size="26" fill="#153657" font-weight="700">服务人员</text>
+</g>
+<g aria-label="服务人员 → 2.1 接单确认">
+<polyline fill="none" points="183,288 446,288" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="459,288 445,294.23 445,281.77"/>
+<text x="321" y="278.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">接单确认</text>
+</g>
+<g aria-label="2.1 → 服务人员 派单任务">
+<polyline fill="none" points="459,332 196,332" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="183,332 197,325.77 197,338.23"/>
+<text x="321" y="322.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">派单任务</text>
+</g>
+<g aria-label="D4 服务机构">
+<rect x="917" y="48" width="198" height="61" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="917" y="48" width="58" height="61" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="946" y="86.20" text-anchor="middle" font-size="22" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D4</text>
+<text x="1045" y="86.78" text-anchor="middle" font-size="23" fill="#075D58" font-weight="700">服务机构</text>
+</g>
+<g aria-label="4 → 2.1 机构范围与距离">
+<polyline fill="none" points="917,78.5 685,78.5" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="672,78.5 686,72.27 686,84.73"/>
+<text x="794.5" y="68.60" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">机构范围与距离</text>
+</g>
+<g aria-label="D3 服务人员">
+<rect x="917" y="126.667" width="198" height="61" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="917" y="126.667" width="58" height="61" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="946" y="164.87" text-anchor="middle" font-size="22" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D3</text>
+<text x="1045" y="165.45" text-anchor="middle" font-size="23" fill="#075D58" font-weight="700">服务人员</text>
+</g>
+<g aria-label="3 → 2.1 人员资质与负荷">
+<polyline fill="none" points="917,157.167 685,157.167" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="672,157.167 686,150.937 686,163.397"/>
+<text x="794.5" y="147.27" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">人员资质与负荷</text>
+</g>
+<g aria-label="D7 服务工单">
+<rect x="917" y="205.333" width="198" height="86" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="917" y="205.333" width="58" height="86" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="946" y="256.03" text-anchor="middle" font-size="22" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D7</text>
+<text x="1045" y="256.61" text-anchor="middle" font-size="23" fill="#075D58" font-weight="700">服务工单</text>
+</g>
+<g aria-label="7 → 2.1 待派工单">
+<polyline fill="none" points="917,226.333 685,226.333" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="672,226.333 686,220.103 686,232.563"/>
+<text x="794.5" y="216.43" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">待派工单</text>
+</g>
+<g aria-label="2.1 → 7 工单状态（已派单）">
+<polyline fill="none" points="672,270.333 904,270.333" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="917,270.333 903,276.563 903,264.103"/>
+<text x="794.5" y="260.43" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">工单状态（已派单）</text>
+</g>
+<g aria-label="D8 派单记录">
+<rect x="917" y="309" width="198" height="86" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="917" y="309" width="58" height="86" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="946" y="359.70" text-anchor="middle" font-size="22" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D8</text>
+<text x="1045" y="360.28" text-anchor="middle" font-size="23" fill="#075D58" font-weight="700">派单记录</text>
+</g>
+<g aria-label="8 → 2.1 历史派单记录">
+<polyline fill="none" points="917,330 685,330" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="672,330 686,323.77 686,336.23"/>
+<text x="794.5" y="320.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">历史派单记录</text>
+</g>
+<g aria-label="2.1 → 8 派单记录">
+<polyline fill="none" points="672,374 904,374" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="917,374 903,380.23 903,367.77"/>
+<text x="794.5" y="364.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">派单记录</text>
+</g>
+<polyline fill="none" points="16,440 1114,440" stroke-width="1.7" stroke="#C4D3E1" stroke-linejoin="round"/>
+<g aria-label="图例">
+<rect x="63.3333" y="464" width="36" height="22" fill="#F5F8FC" rx="0" stroke="#405F7D" stroke-width="2.1"/>
+<text x="114.333" y="482.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">外部实体</text>
+<rect x="260.667" y="463" width="36" height="24" fill="#EDF5FE" rx="7" stroke="#235E9C" stroke-width="2.1"/>
+<text x="311.667" y="482.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">处理过程</text>
+<rect x="458" y="464" width="37" height="22" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2"/>
+<rect x="458" y="464" width="11" height="22" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="509" y="482.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">数据存储</text>
+<polyline fill="none" points="655.333,475 685.333,475" stroke-width="2.6" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="696.333,475 684.333,480.34 684.333,469.66"/>
+<text x="706.333" y="482.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">输入处理过程</text>
+<polyline fill="none" points="892.667,475 922.667,475" stroke-width="2.6" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="933.667,475 921.667,480.34 921.667,469.66"/>
+<text x="943.667" y="482.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">处理过程输出</text>
+</g>
+</svg>

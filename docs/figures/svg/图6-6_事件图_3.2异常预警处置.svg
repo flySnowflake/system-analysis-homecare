@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="504" viewBox="0 0 1130 504" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>异常预警处置</title>
+<rect x="0" y="0" width="1130" height="504" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2.3"/>
+<g aria-label="3.2 异常预警处置">
+<rect x="459" y="25" width="213" height="387" fill="#EDF5FE" rx="18" stroke="#235E9C" stroke-width="2.7"/>
+<text x="565.5" y="186.18" text-anchor="middle" font-size="36" fill="#235E9C" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">3.2</text>
+<polyline fill="none" points="529.5,208.5 601.5,208.5" stroke-width="2.2" stroke="#83A9CA" stroke-linejoin="round"/>
+<text x="565.5" y="247.98" text-anchor="middle" font-size="28" fill="#153657" font-weight="700">异常预警处置</text>
+</g>
+<g aria-label="服务人员">
+<rect x="15" y="25" width="168" height="86" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="99" y="77.36" text-anchor="middle" font-size="26" fill="#153657" font-weight="700">服务人员</text>
+</g>
+<g aria-label="服务人员 → 3.2 现场核实结果">
+<polyline fill="none" points="183,46 446,46" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="459,46 445,52.23 445,39.77"/>
+<text x="321" y="36.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">现场核实结果</text>
+</g>
+<g aria-label="3.2 → 服务人员 处置任务">
+<polyline fill="none" points="459,90 196,90" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="183,90 197,83.77 197,96.23"/>
+<text x="321" y="80.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">处置任务</text>
+</g>
+<g aria-label="社区卫生中心">
+<rect x="15" y="182.5" width="168" height="86" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="99" y="234.14" text-anchor="middle" font-size="24" fill="#153657" font-weight="700">社区卫生中心</text>
+</g>
+<g aria-label="社区卫生中心 → 3.2 核实记录与复核意见">
+<polyline fill="none" points="183,203.5 446,203.5" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="459,203.5 445,209.73 445,197.27"/>
+<text x="321" y="193.60" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">核实记录与复核意见</text>
+</g>
+<g aria-label="3.2 → 社区卫生中心 预警通知（高风险）">
+<polyline fill="none" points="459,247.5 196,247.5" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="183,247.5 197,241.27 197,253.73"/>
+<text x="321" y="237.60" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">预警通知（高风险）</text>
+</g>
+<g aria-label="家属">
+<rect x="15" y="340" width="168" height="72" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="99" y="385.36" text-anchor="middle" font-size="26" fill="#153657" font-weight="700">家属</text>
+</g>
+<g aria-label="3.2 → 家属 预警通知">
+<polyline fill="none" points="459,376 196,376" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="183,376 197,369.77 197,382.23"/>
+<text x="321" y="366.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">预警通知</text>
+</g>
+<g aria-label="D7 服务工单">
+<rect x="917" y="25" width="198" height="61" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="917" y="25" width="58" height="61" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="946" y="63.20" text-anchor="middle" font-size="22" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D7</text>
+<text x="1045" y="63.78" text-anchor="middle" font-size="23" fill="#075D58" font-weight="700">服务工单</text>
+</g>
+<g aria-label="7 → 3.2 超时未签到信息">
+<polyline fill="none" points="917,55.5 685,55.5" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="672,55.5 686,49.27 686,61.73"/>
+<text x="794.5" y="45.60" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">超时未签到信息</text>
+</g>
+<g aria-label="D9 签到记录">
+<rect x="917" y="110.667" width="198" height="61" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="917" y="110.667" width="58" height="61" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="946" y="148.87" text-anchor="middle" font-size="22" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D9</text>
+<text x="1045" y="149.45" text-anchor="middle" font-size="23" fill="#075D58" font-weight="700">签到记录</text>
+</g>
+<g aria-label="9 → 3.2 签到状态">
+<polyline fill="none" points="917,141.167 685,141.167" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="672,141.167 686,134.937 686,147.397"/>
+<text x="794.5" y="131.27" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">签到状态</text>
+</g>
+<g aria-label="D12 健康指标">
+<rect x="917" y="196.333" width="198" height="61" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="917" y="196.333" width="58" height="61" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="946" y="234.53" text-anchor="middle" font-size="22" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D12</text>
+<text x="1045" y="235.11" text-anchor="middle" font-size="23" fill="#075D58" font-weight="700">健康指标</text>
+</g>
+<g aria-label="12 → 3.2 异常健康指标">
+<polyline fill="none" points="917,226.833 685,226.833" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="672,226.833 686,220.603 686,233.063"/>
+<text x="794.5" y="216.93" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">异常健康指标</text>
+</g>
+<g aria-label="D13 预警事件">
+<rect x="917" y="282" width="198" height="130" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="917" y="282" width="58" height="130" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="946" y="354.70" text-anchor="middle" font-size="22" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D13</text>
+<text x="1045" y="355.28" text-anchor="middle" font-size="23" fill="#075D58" font-weight="700">预警事件</text>
+</g>
+<g aria-label="13 → 3.2 预警状态">
+<polyline fill="none" points="917,303 685,303" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="672,303 686,296.77 686,309.23"/>
+<text x="794.5" y="293.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">预警状态</text>
+</g>
+<g aria-label="3.2 → 13 预警等级与响应时间">
+<polyline fill="none" points="672,347 904,347" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="917,347 903,353.23 903,340.77"/>
+<text x="794.5" y="337.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">预警等级与响应时间</text>
+</g>
+<g aria-label="3.2 → 13 处置结果与关闭时间">
+<polyline fill="none" points="672,391 904,391" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="917,391 903,397.23 903,384.77"/>
+<text x="794.5" y="381.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">处置结果与关闭时间</text>
+</g>
+<polyline fill="none" points="16,434 1114,434" stroke-width="1.7" stroke="#C4D3E1" stroke-linejoin="round"/>
+<g aria-label="图例">
+<rect x="63.3333" y="458" width="36" height="22" fill="#F5F8FC" rx="0" stroke="#405F7D" stroke-width="2.1"/>
+<text x="114.333" y="476.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">外部实体</text>
+<rect x="260.667" y="457" width="36" height="24" fill="#EDF5FE" rx="7" stroke="#235E9C" stroke-width="2.1"/>
+<text x="311.667" y="476.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">处理过程</text>
+<rect x="458" y="458" width="37" height="22" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2"/>
+<rect x="458" y="458" width="11" height="22" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="509" y="476.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">数据存储</text>
+<polyline fill="none" points="655.333,469 685.333,469" stroke-width="2.6" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="696.333,469 684.333,474.34 684.333,463.66"/>
+<text x="706.333" y="476.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">输入处理过程</text>
+<polyline fill="none" points="892.667,469 922.667,469" stroke-width="2.6" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="933.667,469 921.667,474.34 921.667,463.66"/>
+<text x="943.667" y="476.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">处理过程输出</text>
+</g>
+</svg>

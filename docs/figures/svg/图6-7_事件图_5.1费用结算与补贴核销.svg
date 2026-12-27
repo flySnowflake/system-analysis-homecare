@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="517" viewBox="0 0 1130 517" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>费用结算与补贴核销</title>
+<rect x="0" y="0" width="1130" height="517" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2.3"/>
+<g aria-label="5.1 费用结算与补贴核销">
+<rect x="459" y="25" width="213" height="400" fill="#EDF5FE" rx="18" stroke="#235E9C" stroke-width="2.7"/>
+<text x="565.5" y="173.64" text-anchor="middle" font-size="36" fill="#235E9C" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">5.1</text>
+<polyline fill="none" points="529.5,195.96 601.5,195.96" stroke-width="2.2" stroke="#83A9CA" stroke-linejoin="round"/>
+<text x="565.5" y="235.44" text-anchor="middle" font-size="28" fill="#153657" font-weight="700">费用结算</text>
+<text x="565.5" y="273.52" text-anchor="middle" font-size="28" fill="#153657" font-weight="700">与补贴核销</text>
+</g>
+<g aria-label="老人/家属">
+<rect x="15" y="25" width="183" height="72" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="106.5" y="70.36" text-anchor="middle" font-size="26" fill="#153657" font-weight="700">老人/家属</text>
+</g>
+<g aria-label="5.1 → 老人/家属 账单与支付结果">
+<polyline fill="none" points="459,61 211,61" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="198,61 212,54.77 212,67.23"/>
+<text x="328.5" y="51.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">账单与支付结果</text>
+</g>
+<g aria-label="街道">
+<rect x="15" y="153" width="183" height="130" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="106.5" y="227.36" text-anchor="middle" font-size="26" fill="#153657" font-weight="700">街道</text>
+</g>
+<g aria-label="5.1 → 街道 补贴资格审核申请">
+<polyline fill="none" points="459,174 211,174" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="198,174 212,167.77 212,180.23"/>
+<text x="328.5" y="164.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">补贴资格审核申请</text>
+</g>
+<g aria-label="街道 → 5.1 资格审核与核定金额">
+<polyline fill="none" points="198,218 446,218" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="459,218 445,224.23 445,211.77"/>
+<text x="328.5" y="208.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">资格审核与核定金额</text>
+</g>
+<g aria-label="街道 → 5.1 补贴核销结果">
+<polyline fill="none" points="198,262 446,262" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="459,262 445,268.23 445,255.77"/>
+<text x="328.5" y="252.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">补贴核销结果</text>
+</g>
+<g aria-label="支付/结算机构">
+<rect x="15" y="339" width="183" height="86" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="106.5" y="390.64" text-anchor="middle" font-size="24" fill="#153657" font-weight="700">支付/结算机构</text>
+</g>
+<g aria-label="5.1 → 支付/结算机构 支付指令（个人自付）">
+<polyline fill="none" points="459,360 211,360" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="198,360 212,353.77 212,366.23"/>
+<text x="328.5" y="350.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">支付指令（个人自付）</text>
+</g>
+<g aria-label="支付/结算机构 → 5.1 支付结果与支付流水号">
+<polyline fill="none" points="198,404 446,404" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="459,404 445,410.23 445,397.77"/>
+<text x="328.5" y="394.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">支付结果与支付流水号</text>
+</g>
+<g aria-label="D7 服务工单">
+<rect x="917" y="25" width="198" height="61" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="917" y="25" width="58" height="61" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="946" y="63.20" text-anchor="middle" font-size="22" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D7</text>
+<text x="1045" y="63.78" text-anchor="middle" font-size="23" fill="#075D58" font-weight="700">服务工单</text>
+</g>
+<g aria-label="7 → 5.1 已完成工单与确认信息">
+<polyline fill="none" points="917,55.5 685,55.5" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="672,55.5 686,49.27 686,61.73"/>
+<text x="794.5" y="45.60" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">已完成工单与确认信息</text>
+</g>
+<g aria-label="D5 服务项目">
+<rect x="917" y="106.667" width="198" height="61" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="917" y="106.667" width="58" height="61" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="946" y="144.87" text-anchor="middle" font-size="22" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D5</text>
+<text x="1045" y="145.45" text-anchor="middle" font-size="23" fill="#075D58" font-weight="700">服务项目</text>
+</g>
+<g aria-label="5 → 5.1 标准价格与补贴比例">
+<polyline fill="none" points="917,137.167 685,137.167" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="672,137.167 686,130.937 686,143.397"/>
+<text x="794.5" y="127.27" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">标准价格与补贴比例</text>
+</g>
+<g aria-label="D16 结算单">
+<rect x="917" y="188.333" width="198" height="130" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="917" y="188.333" width="58" height="130" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="946" y="261.03" text-anchor="middle" font-size="22" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D16</text>
+<text x="1045" y="261.61" text-anchor="middle" font-size="23" fill="#075D58" font-weight="700">结算单</text>
+</g>
+<g aria-label="16 → 5.1 已有结算信息">
+<polyline fill="none" points="917,209.333 685,209.333" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="672,209.333 686,203.103 686,215.563"/>
+<text x="794.5" y="199.43" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">已有结算信息</text>
+</g>
+<g aria-label="5.1 → 16 结算单（金额与自付）">
+<polyline fill="none" points="672,253.333 904,253.333" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="917,253.333 903,259.563 903,247.103"/>
+<text x="794.5" y="243.43" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">结算单（金额与自付）</text>
+</g>
+<g aria-label="5.1 → 16 支付流水号与核销状态">
+<polyline fill="none" points="672,297.333 904,297.333" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="917,297.333 903,303.563 903,291.103"/>
+<text x="794.5" y="287.43" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">支付流水号与核销状态</text>
+</g>
+<g aria-label="D17 补贴记录">
+<rect x="917" y="339" width="198" height="86" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="917" y="339" width="58" height="86" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="946" y="389.70" text-anchor="middle" font-size="22" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D17</text>
+<text x="1045" y="390.28" text-anchor="middle" font-size="23" fill="#075D58" font-weight="700">补贴记录</text>
+</g>
+<g aria-label="17 → 5.1 已有补贴信息">
+<polyline fill="none" points="917,360 685,360" stroke-width="2.8" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="672,360 686,353.77 686,366.23"/>
+<text x="794.5" y="350.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">已有补贴信息</text>
+</g>
+<g aria-label="5.1 → 17 补贴记录">
+<polyline fill="none" points="672,404 904,404" stroke-width="2.8" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="917,404 903,410.23 903,397.77"/>
+<text x="794.5" y="394.10" text-anchor="middle" font-size="22" fill="#153657" font-weight="400">补贴记录</text>
+</g>
+<polyline fill="none" points="16,447 1114,447" stroke-width="1.7" stroke="#C4D3E1" stroke-linejoin="round"/>
+<g aria-label="图例">
+<rect x="63.3333" y="471" width="36" height="22" fill="#F5F8FC" rx="0" stroke="#405F7D" stroke-width="2.1"/>
+<text x="114.333" y="489.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">外部实体</text>
+<rect x="260.667" y="470" width="36" height="24" fill="#EDF5FE" rx="7" stroke="#235E9C" stroke-width="2.1"/>
+<text x="311.667" y="489.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">处理过程</text>
+<rect x="458" y="471" width="37" height="22" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2"/>
+<rect x="458" y="471" width="11" height="22" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="509" y="489.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">数据存储</text>
+<polyline fill="none" points="655.333,482 685.333,482" stroke-width="2.6" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="696.333,482 684.333,487.34 684.333,476.66"/>
+<text x="706.333" y="489.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">输入处理过程</text>
+<polyline fill="none" points="892.667,482 922.667,482" stroke-width="2.6" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="933.667,482 921.667,487.34 921.667,476.66"/>
+<text x="943.667" y="489.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">处理过程输出</text>
+</g>
+</svg>

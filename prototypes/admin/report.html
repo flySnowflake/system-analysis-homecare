@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>统计报表 - 居家养老服务平台 · 运营管理端</title>
+<style>
+:root{--blue:#165DFF;--blue-d:#0E42D2;--cyan:#0FC6C2;--orange:#FF7D00;--orange-l:#FFF3E8;--bg:#F2F6FC;--card:#FFFFFF;--text:#1D2129;--muted:#4E5969;--sub:#86909C;--line:#E2E8F0;--ok:#00B42A;--ok-l:#E8FFEA;--danger:#F53F3F;--danger-l:#FFECE8;--blue-l:#E8F0FF;--shadow:0 6px 18px rgba(22,93,255,.08);}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC","Heiti SC",Arial,sans-serif;background:#DCE5F2;color:var(--text);font-size:13px;line-height:1.55;-webkit-font-smoothing:antialiased;}
+a{color:inherit;text-decoration:none;cursor:pointer;}
+button{font-family:inherit;}
+.app{display:flex;width:100%;max-width:1440px;margin:0 auto;min-height:100vh;background:var(--bg);}
+.side{flex:0 0 220px;width:220px;background:linear-gradient(168deg,#0C3FC7 0%,#1558F5 48%,#0B87E0 100%);color:#fff;padding:18px 14px 16px;display:flex;flex-direction:column;position:relative;overflow:hidden;}
+.side::before{content:"";position:absolute;right:-90px;top:126px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(15,198,194,.34),rgba(15,198,194,0) 70%);}
+.side::after{content:"";position:absolute;left:-80px;bottom:-80px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(255,125,0,.18),rgba(255,125,0,0) 70%);}
+.brand{display:flex;align-items:center;gap:10px;padding:2px 4px 0;position:relative;z-index:1;}
+.brand-icon{width:40px;height:40px;border-radius:13px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.26);display:flex;align-items:center;justify-content:center;flex:0 0 auto;}
+.brand-icon svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;}
+.brand-title{font-size:14px;font-weight:800;letter-spacing:.02em;line-height:1.3;}
+.brand-sub{font-size:10.5px;opacity:.82;margin-top:2px;letter-spacing:.08em;}
+.nav{display:flex;flex-direction:column;gap:4px;margin-top:22px;position:relative;z-index:1;}
+.nav-cap{font-size:10px;letter-spacing:.14em;color:rgba(255,255,255,.55);padding:0 8px 5px;}
+.nav-item{display:flex;align-items:center;gap:9px;height:43px;padding:0 11px;border-radius:11px;color:rgba(255,255,255,.87);font-size:13px;font-weight:600;transition:background .16s,color .16s;}
+.nav-item svg{width:18px;height:18px;flex:0 0 auto;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;opacity:.95;}
+.nav-item:hover{background:rgba(255,255,255,.15);color:#fff;}
+.nav-item.on{background:#fff;color:var(--blue-d);box-shadow:0 7px 16px rgba(4,32,110,.26);font-weight:800;}
+.nav-item .badge{margin-left:auto;font-size:10px;background:var(--orange);color:#fff;padding:1px 6px;border-radius:8px;font-weight:700;line-height:1.5;}
+.side-foot{margin-top:auto;position:relative;z-index:1;padding-top:14px;}
+.duty{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:9px 11px;}
+.duty-top{font-size:10.5px;color:rgba(255,255,255,.84);display:flex;align-items:center;gap:6px;}
+.dot-on{width:6px;height:6px;border-radius:50%;background:#3DF25B;box-shadow:0 0 0 3px rgba(61,242,91,.2);flex:0 0 auto;}
+.duty-name{font-size:12px;font-weight:700;margin-top:5px;}
+.duty-date{font-size:10px;color:rgba(255,255,255,.72);margin-top:3px;}
+.ver{font-size:9.5px;color:rgba(255,255,255,.56);text-align:center;margin-top:10px;letter-spacing:.02em;}
+.main{flex:1;min-width:0;display:flex;flex-direction:column;}
+.topbar{background:#fff;border-bottom:1px solid #E4EBF7;padding:8px 24px 8px;display:flex;align-items:center;gap:18px;}
+.tb-left{flex:1;min-width:0;}
+.crumb{font-size:11px;color:var(--sub);display:flex;align-items:center;gap:6px;}
+.crumb .sep{color:#C9D3E3;}
+.crumb .cur{color:var(--blue);font-weight:700;}
+.tb-title-row{display:flex;align-items:baseline;gap:12px;margin-top:3px;}
+.tb-title-row h1{font-size:19px;font-weight:800;margin:0;letter-spacing:.02em;line-height:1.35;color:#101928;flex:0 0 auto;}
+.tb-desc{font-size:11px;color:var(--muted);font-weight:400;line-height:1.55;}
+.tb-right{display:flex;align-items:center;gap:14px;flex:0 0 auto;}
+.date-chip{display:flex;align-items:center;gap:6px;height:34px;padding:0 12px;border:1px solid #E1E9F6;border-radius:10px;background:#F7FAFF;color:var(--muted);font-size:11.5px;}
+.date-chip strong{color:var(--blue);font-family:Consolas,"Courier New",monospace;font-size:12px;}
+.role{display:flex;align-items:center;gap:9px;padding-left:14px;border-left:1px solid #E9EFF8;}
+.role-txt{text-align:right;}
+.role-name{font-size:12px;font-weight:700;line-height:1.35;}
+.role-sub{font-size:10.5px;color:var(--sub);margin-top:1px;}
+.avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--cyan));color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;box-shadow:0 4px 10px rgba(22,93,255,.25);flex:0 0 auto;}
+.content{flex:1;display:flex;flex-direction:column;padding:10px 24px 0;min-width:0;}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:10px;}
+.kpi{background:#fff;border-radius:14px;border:1px solid rgba(22,93,255,.05);box-shadow:var(--shadow);padding:9px 15px;display:flex;align-items:center;gap:11px;position:relative;overflow:hidden;}
+.kpi::after{content:"";position:absolute;right:-26px;top:-26px;width:86px;height:86px;border-radius:50%;background:rgba(22,93,255,.045);}
+.kpi-ico{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex:0 0 auto;}
+.kpi-ico svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+.kpi-ico.blue{background:var(--blue-l);color:var(--blue);}
+.kpi-ico.cyan{background:#E4FAF9;color:#0AA39F;}
+.kpi-ico.orange{background:var(--orange-l);color:#E87200;}
+.kpi-ico.red{background:var(--danger-l);color:var(--danger);}
+.kpi-label{font-size:11.5px;color:var(--sub);}
+.kpi-value{font-size:20px;font-weight:800;line-height:1.25;margin-top:1px;letter-spacing:.01em;font-variant-numeric:tabular-nums;}
+.kpi-value span{font-size:11.5px;font-weight:600;color:var(--muted);margin-left:2px;}
+.kpi-note{font-size:10.5px;color:var(--sub);margin-top:1px;}
+.kpi-note b{color:var(--ok);font-weight:700;}
+.kpi-note b.dn{color:var(--danger);}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 348px;gap:16px;align-items:start;}
+.col{min-width:0;}
+.foot{margin-top:auto;padding:4px 2px;font-size:10.5px;color:#9AA5B5;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;line-height:1.6;}
+.foot .right{color:#B1BAC7;}
+.card{background:#fff;border-radius:15px;border:1px solid rgba(22,93,255,.05);box-shadow:var(--shadow);padding:10px 16px;}
+.card+.card{margin-top:12px;}
+.card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:8px;}
+.sec-title{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:800;margin:0;line-height:1.4;}
+.sec-title .dot{width:4px;height:14px;border-radius:2px;background:linear-gradient(180deg,var(--blue),var(--cyan));flex:0 0 auto;}
+.sec-sub{font-size:10.5px;color:var(--sub);margin-top:2px;font-weight:400;line-height:1.5;}
+.head-tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end;}
+.pill{display:inline-flex;align-items:center;gap:4px;padding:1.5px 7px;border-radius:999px;font-size:10.5px;font-weight:700;line-height:1.55;background:var(--blue-l);color:var(--blue);white-space:nowrap;}
+.pill.green{background:var(--ok-l);color:#0A7A22;}
+.pill.orange{background:var(--orange-l);color:#BF5B00;}
+.pill.red{background:var(--danger-l);color:#CB2634;}
+.pill.gray{background:#F2F3F5;color:#5B6778;}
+.pill.cyan{background:#E4FAF9;color:#0A8E8A;}
+.pill.big{font-size:11.5px;padding:3px 10px;}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:30px;padding:0 14px;border-radius:9px;border:0;background:linear-gradient(135deg,var(--blue),#2C7BFF);color:#fff;font-size:12.5px;font-weight:700;cursor:pointer;box-shadow:0 4px 12px rgba(22,93,255,.22);transition:filter .15s,transform .15s,box-shadow .15s;white-space:nowrap;}
+.btn:hover{filter:brightness(1.06);transform:translateY(-1px);box-shadow:0 7px 16px rgba(22,93,255,.28);}
+.btn:active{transform:translateY(0);box-shadow:none;}
+.btn.xs{height:26px;padding:0 10px;font-size:11.5px;border-radius:7px;box-shadow:0 3px 8px rgba(22,93,255,.16);}
+.btn.ghost{background:var(--blue-l);color:var(--blue);box-shadow:none;}
+.btn.ghost:hover{background:#DCE9FF;}
+.btn.line{background:#fff;color:var(--muted);border:1px solid #DDE6F4;box-shadow:none;}
+.btn.line:hover{border-color:#B9CDF4;color:var(--blue);background:#F7FAFF;}
+.btn.orange{background:linear-gradient(135deg,#FF9A2E,var(--orange));box-shadow:0 4px 12px rgba(255,125,0,.22);}
+.btn-row{display:flex;gap:8px;}
+.tblwrap{border:1px solid #E7EDF8;border-radius:11px;overflow:hidden;background:#fff;}
+table.tbl{width:100%;border-collapse:collapse;table-layout:fixed;}
+table.tbl th{background:#F6FAFF;color:#5B6778;font-size:11px;font-weight:700;text-align:left;padding:5px 7px;border-bottom:1px solid #E7EDF8;white-space:nowrap;overflow:hidden;}
+table.tbl td{padding:4px 7px;border-bottom:1px solid #F1F5FB;font-size:11.5px;vertical-align:middle;overflow:hidden;}
+table.tbl tbody tr{cursor:pointer;transition:background .14s;}
+table.tbl tbody tr:hover{background:#F8FBFF;}
+table.tbl tbody tr:last-child td{border-bottom:0;}
+table.tbl tbody tr.sel{background:#EDF4FF;box-shadow:inset 3px 0 0 var(--blue);}
+.mono{font-family:Consolas,"Courier New",monospace;font-size:11px;color:var(--blue);letter-spacing:-.2px;white-space:nowrap;}
+.num{font-family:Consolas,"Courier New",monospace;font-variant-numeric:tabular-nums;letter-spacing:-.1px;}
+.muted{color:var(--muted);}
+.sub{color:var(--sub);font-size:10.5px;line-height:1.45;}
+.right{text-align:right;}
+.strong{font-weight:700;}
+.cell-t{font-weight:600;line-height:1.4;}
+.timeline{position:relative;}
+.tl-item{display:flex;gap:9px;position:relative;padding-bottom:7px;}
+.tl-item:last-child{padding-bottom:0;}
+.tl-item::before{content:"";position:absolute;left:9px;top:20px;bottom:-2px;width:2px;background:#DDE5F0;}
+.tl-item:last-child::before{display:none;}
+.tl-dot{width:20px;height:20px;border-radius:50%;background:#DDE5F0;color:#fff;display:flex;align-items:center;justify-content:center;font-size:9.5px;font-weight:800;flex:0 0 auto;z-index:1;}
+.tl-item.done .tl-dot{background:var(--ok);}
+.tl-item.cur .tl-dot{background:var(--blue);box-shadow:0 0 0 3px rgba(22,93,255,.15);}
+.tl-item.warn .tl-dot{background:var(--orange);box-shadow:0 0 0 3px rgba(255,125,0,.14);}
+.tl-item.cur::before{background:linear-gradient(var(--blue),#DDE5F0);}
+.tl-body{flex:1;padding-top:0;min-width:0;}
+.tl-title{font-size:12.5px;font-weight:700;display:flex;align-items:center;gap:6px;flex-wrap:wrap;line-height:1.35;}
+.tl-meta{font-size:10.8px;color:var(--sub);margin-top:1px;line-height:1.45;}
+.tl-time{font-size:10.5px;color:var(--sub);font-weight:400;font-family:Consolas,"Courier New",monospace;}
+.notice{border-radius:11px;padding:6px 10px;border:1px solid;margin-bottom:6px;font-size:11px;line-height:1.5;}
+.notice:last-child{margin-bottom:0;}
+.notice-top{display:flex;align-items:center;gap:6px;margin-bottom:3px;}
+.notice-id{font-family:Consolas,"Courier New",monospace;font-size:10.5px;color:var(--muted);}
+.notice-text{font-size:10.8px;color:var(--muted);}
+.notice-text strong{color:#C24A00;font-weight:700;}
+.notice.orange{background:#FFF9F2;border-color:#FFE3C8;}
+.notice.red{background:#FFF6F5;border-color:#FFD8D3;}
+.notice.blue{background:#F5F9FF;border-color:#D9E7FF;}
+.notice.blue .notice-text strong{color:var(--blue);}
+.notice .btn{margin-top:4px;}
+.kv-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;}
+.kv{min-width:0;}
+.kv .k{font-size:10px;color:var(--sub);letter-spacing:.02em;}
+.kv .v{font-size:11.5px;font-weight:600;margin-top:1px;line-height:1.45;word-break:break-all;}
+#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,18px);background:#1D2129;color:#fff;padding:9px 18px;border-radius:10px;font-size:12px;box-shadow:0 12px 28px rgba(0,0,0,.24);opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;z-index:99;max-width:640px;text-align:center;}
+#toast.on{opacity:1;transform:translate(-50%,0);}
+
+.kpi-ico.green{background:var(--ok-l);color:#0A7A22;}
+.legend{display:flex;align-items:center;gap:12px;font-size:10.5px;color:var(--muted);padding-top:3px;}
+.lg{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;}
+.lg-bar{width:10px;height:10px;border-radius:3px;background:linear-gradient(180deg,#4C86FF,#165DFF);}
+.lg-line{width:13px;height:2px;border-radius:1px;background:#FF7D00;position:relative;}
+.lg-line::after{content:"";position:absolute;left:3px;top:-3px;width:7px;height:7px;border-radius:50%;background:#fff;border:2px solid #FF7D00;}
+.chart-wrap{border:1px solid #EAF1FB;border-radius:12px;padding:6px 10px 2px;background:linear-gradient(180deg,#FBFDFF,#FFFFFF);}
+.chart{display:block;width:100%;height:auto;}
+.chart-note{font-size:10.5px;color:var(--sub);line-height:1.5;margin-top:6px;padding-top:6px;border-top:1px dashed #E6ECF6;}
+.otbl td{padding:4px 7px;}
+.otbl .organ{font-size:11.3px;font-weight:600;line-height:1.45;color:var(--text);}
+.otbl tr.total{cursor:default;background:#F7FAFF;}
+.otbl tr.total td{font-weight:700;color:var(--text);}
+.otbl tr.total:hover{background:#F7FAFF;}
+.bar-list{display:flex;flex-direction:column;gap:2px;}
+.bar-row{display:flex;align-items:center;gap:8px;padding:1px 0;}
+.bar-label{width:52px;flex:0 0 auto;font-size:10.8px;color:var(--muted);}
+.bar{flex:1;height:6px;border-radius:3px;background:#EEF3FB;overflow:hidden;}
+.bar i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,#165DFF,#0FC6C2);}
+.bar-val{width:84px;flex:0 0 auto;text-align:right;font-size:10px;color:var(--sub);font-family:Consolas,"Courier New",monospace;}
+.bar-note{font-size:10.3px;color:var(--sub);line-height:1.5;margin-top:6px;padding-top:6px;border-top:1px dashed #E6ECF6;}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;}
+.stat{background:#F8FBFF;border:1px solid #EAF1FB;border-radius:10px;padding:5px 9px;}
+.stat-k{font-size:10px;color:var(--sub);}
+.stat-v{font-size:15px;font-weight:800;line-height:1.35;margin-top:1px;font-variant-numeric:tabular-nums;}
+.stat-v span{font-size:10px;font-weight:600;color:var(--muted);margin-left:2px;}
+.policy-list{display:flex;flex-direction:column;gap:1px;}
+.policy{display:flex;gap:7px;align-items:flex-start;font-size:10.3px;color:var(--sub);line-height:1.45;padding:1px 0;}
+.policy .pill{flex:0 0 auto;margin-top:1px;}
+
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="side"><div class="brand"><div class="brand-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.4 12 4l9 7.4"/><path d="M5.4 10.4v9.9h13.2v-9.9"/><path d="M12 18c-1.9-1.3-3-2.2-3-3.5a1.72 1.72 0 0 1 3-1.05A1.72 1.72 0 0 1 15 14.5c0 1.3-1.1 2.2-3 3.5Z"/></svg></div><div><div class="brand-title">居家养老服务平台</div><div class="brand-sub">运营管理端</div></div></div><nav class="nav"><div class="nav-cap">服务运营</div><a class="nav-item" href="report.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/></svg>工作台</a><a class="nav-item" href="dispatch.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4.5" width="14" height="16" rx="2.6"/><path d="M9.5 4.5V3.2h5v1.3"/><path d="M8.6 10.2h6.8M8.6 14.2h4.6"/></svg>派单调度</a><a class="nav-item" href="alert.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 15.4V11a6 6 0 1 0-12 0v4.4l-1.6 2h15.2L18 15.4Z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>预警处置<span class="badge">2</span></a><a class="nav-item" href="settlement.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10.2h18"/><circle cx="16.6" cy="14.6" r="1.2"/></svg>结算核销</a><a class="nav-item on" href="report.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16M4 20h16"/><path d="M8 16.5v-5M12.4 16.5V8.2M16.8 16.5v-7"/></svg>运营报表</a></nav><div class="side-foot"><div class="duty"><div class="duty-top"><span class="dot-on"></span>值班调度 · 在岗 8 人</div><div class="duty-name">区级调度中心 · 当日值班</div><div class="duty-date">数据更新 2026-12-21 13:02</div></div><div class="ver">居家养老管理系统 · 第9章原型 v1.4.0</div></div></aside>
+<div class="main">
+<header class="topbar"><div class="tb-left"><div class="crumb"><span>运营管理</span><span class="sep">/</span><span>运营报表</span><span class="sep">/</span><span class="cur">统计报表</span></div><div class="tb-title-row"><h1>统计报表</h1><div class="tb-desc">已归档服务工单口径（不含已取消）；2026-12 工单量 1268 单、准时率 96.8%、投诉率 1.2%、补贴金额 3.8420 万元。</div></div></div><div class="tb-right"><div class="date-chip">数据日期 <strong>2026-12-21</strong></div><div class="role"><div class="role-txt"><div class="role-name">运营主管 · 平台运营</div><div class="role-sub">陈志远 · 运营分析组</div></div><div class="avatar">陈</div></div></div></header>
+<main class="content">
+<section class="kpis"><div class="kpi"><div class="kpi-ico blue"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4.5" width="14" height="16" rx="2.6"/><path d="M9.5 4.5V3.2h5v1.3"/><path d="M8.6 10.2h6.8M8.6 14.2h4.6"/></svg></div><div><div class="kpi-label">月度工单量</div><div class="kpi-value">1268<span>单</span></div><div class="kpi-note">环比 <b>+6.7%</b> · 11 月 1188 单</div></div></div><div class="kpi"><div class="kpi-ico cyan"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8 12.3l2.7 2.7L16 9.4"/></svg></div><div><div class="kpi-label">准时率</div><div class="kpi-value">96.8<span>%</span></div><div class="kpi-note">环比 <b>+0.4 个百分点</b> · 准时 1227 单</div></div></div><div class="kpi"><div class="kpi-ico orange"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.4 21 19.6H3L12 4.4Z"/><path d="M12 9.4v4.6"/><path d="M12 17.1v.2"/></svg></div><div><div class="kpi-label">投诉率</div><div class="kpi-value">1.2<span>%</span></div><div class="kpi-note">环比 <b>−0.3 个百分点</b> · 投诉单 15 单</div></div></div><div class="kpi"><div class="kpi-ico green"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6.4" width="18" height="11.2" rx="2.8"/><circle cx="12" cy="12" r="2.5"/></svg></div><div><div class="kpi-label">补贴金额</div><div class="kpi-value">3.8420<span>万元</span></div><div class="kpi-note">11 月 3.6540 万元 · 环比 <b>+5.1%</b></div></div></div></section>
+<div class="grid2">
+  <div class="col">
+    <section class="card">
+      <div class="card-head">
+        <div>
+          <div class="sec-title"><span class="dot"></span>月度工单量与准时率趋势</div>
+          <div class="sec-sub">2026-07 至 2026-12 · 已归档服务工单口径（不含已取消）</div>
+        </div>
+        <div class="legend">
+          <span class="lg"><i class="lg-bar"></i>月度工单量（单）</span>
+          <span class="lg"><i class="lg-line"></i>准时率（%）</span>
+        </div>
+      </div>
+      <div class="chart-wrap">
+        <svg class="chart" viewBox="0 0 740 250" role="img" aria-label="2026年7月至12月月度工单量与准时率趋势图">
+          <defs>
+            <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#4C86FF"/>
+              <stop offset="100%" stop-color="#165DFF"/>
+            </linearGradient>
+          </defs>
+          <g stroke="#EDF2FA" stroke-width="1">
+            <line x1="46" y1="16" x2="700" y2="16"/>
+            <line x1="46" y1="65.5" x2="700" y2="65.5"/>
+            <line x1="46" y1="115" x2="700" y2="115"/>
+            <line x1="46" y1="164.5" x2="700" y2="164.5"/>
+            <line x1="46" y1="214" x2="700" y2="214" stroke="#DDE6F4"/>
+          </g>
+          <text x="46" y="11" fill="#86909C" font-size="10">工单量（单）</text>
+          <text x="700" y="11" fill="#C08A4A" font-size="10" text-anchor="end">准时率（%）</text>
+          <g fill="#9AA5B5" font-size="10" font-family="Consolas,monospace" text-anchor="end">
+            <text x="38" y="20">1400</text>
+            <text x="38" y="69.5">1050</text>
+            <text x="38" y="119">700</text>
+            <text x="38" y="168.5">350</text>
+            <text x="38" y="218">0</text>
+          </g>
+          <g fill="#C08A4A" font-size="10" font-family="Consolas,monospace">
+            <text x="706" y="20">100</text>
+            <text x="706" y="69.5">97.5</text>
+            <text x="706" y="119">95</text>
+            <text x="706" y="168.5">92.5</text>
+            <text x="706" y="218">90</text>
+          </g>
+          <g>
+            <rect x="81.5" y="69.2" width="38" height="144.8" rx="7" fill="url(#barGrad)"/>
+            <rect x="190.5" y="59.6" width="38" height="154.4" rx="7" fill="url(#barGrad)"/>
+            <rect x="299.5" y="53.3" width="38" height="160.7" rx="7" fill="url(#barGrad)"/>
+            <rect x="408.5" y="49.9" width="38" height="164.1" rx="7" fill="url(#barGrad)"/>
+            <rect x="517.5" y="46" width="38" height="168" rx="7" fill="url(#barGrad)"/>
+            <rect x="626.5" y="34.7" width="38" height="179.3" rx="7" fill="url(#barGrad)"/>
+          </g>
+          <g fill="#FFFFFF" font-size="11" font-weight="700" font-family="Consolas,monospace" text-anchor="middle">
+            <text x="100.5" y="86.2">1024</text>
+            <text x="209.5" y="76.6">1092</text>
+            <text x="318.5" y="70.3">1136</text>
+            <text x="427.5" y="66.9">1160</text>
+            <text x="536.5" y="63">1188</text>
+            <text x="645.5" y="51.7">1268</text>
+          </g>
+          <polyline points="100.5,130.8 209.5,119 318.5,107.1 427.5,97.2 536.5,87.3 645.5,79.4" fill="none" stroke="#FF7D00" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <g>
+            <circle cx="100.5" cy="130.8" r="4" fill="#FFFFFF" stroke="#FF7D00" stroke-width="2.4"/>
+            <circle cx="209.5" cy="119" r="4" fill="#FFFFFF" stroke="#FF7D00" stroke-width="2.4"/>
+            <circle cx="318.5" cy="107.1" r="4" fill="#FFFFFF" stroke="#FF7D00" stroke-width="2.4"/>
+            <circle cx="427.5" cy="97.2" r="4" fill="#FFFFFF" stroke="#FF7D00" stroke-width="2.4"/>
+            <circle cx="536.5" cy="87.3" r="4" fill="#FFFFFF" stroke="#FF7D00" stroke-width="2.4"/>
+            <circle cx="645.5" cy="79.4" r="4" fill="#FFFFFF" stroke="#FF7D00" stroke-width="2.4"/>
+          </g>
+          <g>
+            <rect x="81" y="108.8" width="39" height="16" rx="7" fill="#FFFDF9" opacity="0.96" stroke="#FFE3C8"/>
+            <text x="100.5" y="120.4" fill="#BF5B00" font-size="10" font-family="Consolas,monospace" text-anchor="middle">94.2%</text>
+            <rect x="190" y="97" width="39" height="16" rx="7" fill="#FFFDF9" opacity="0.96" stroke="#FFE3C8"/>
+            <text x="209.5" y="108.6" fill="#BF5B00" font-size="10" font-family="Consolas,monospace" text-anchor="middle">94.8%</text>
+            <rect x="299" y="85.1" width="39" height="16" rx="7" fill="#FFFDF9" opacity="0.96" stroke="#FFE3C8"/>
+            <text x="318.5" y="96.7" fill="#BF5B00" font-size="10" font-family="Consolas,monospace" text-anchor="middle">95.4%</text>
+            <rect x="408" y="75.2" width="39" height="16" rx="7" fill="#FFFDF9" opacity="0.96" stroke="#FFE3C8"/>
+            <text x="427.5" y="86.8" fill="#BF5B00" font-size="10" font-family="Consolas,monospace" text-anchor="middle">95.9%</text>
+            <rect x="517" y="65.3" width="39" height="16" rx="7" fill="#FFFDF9" opacity="0.96" stroke="#FFE3C8"/>
+            <text x="536.5" y="76.9" fill="#BF5B00" font-size="10" font-family="Consolas,monospace" text-anchor="middle">96.4%</text>
+            <rect x="626" y="57.4" width="39" height="16" rx="7" fill="#FFFDF9" opacity="0.96" stroke="#FFE3C8"/>
+            <text x="645.5" y="69" fill="#BF5B00" font-size="10" font-family="Consolas,monospace" text-anchor="middle">96.8%</text>
+          </g>
+          <g fill="#86909C" font-size="10.5" font-family="Consolas,monospace" text-anchor="middle">
+            <text x="100.5" y="233">2026-07</text>
+            <text x="209.5" y="233">2026-08</text>
+            <text x="318.5" y="233">2026-09</text>
+            <text x="427.5" y="233">2026-10</text>
+            <text x="536.5" y="233">2026-11</text>
+            <text x="645.5" y="233">2026-12</text>
+          </g>
+        </svg>
+      </div>
+      <div class="chart-note">2026-12 月度工单量 1268 单（环比 +6.7%），准时率 96.8%（准时 1227 单）；投诉单 15 单，投诉率 1.2%。数据来源：E07 服务工单归档记录。</div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div>
+          <div class="sec-title"><span class="dot"></span>机构维度统计</div>
+          <div class="sec-sub">2026-12 · 按服务机构汇总 · 信用分初始 100 分，低于 60 分纳入重点监管</div>
+        </div>
+        <div class="head-tools"><span class="pill gray">机构 5 家</span><button class="btn xs line" data-toast="已导出机构维度统计表（2026-12）">导出</button></div>
+      </div>
+      <div class="tblwrap">
+        <table class="tbl otbl">
+          <colgroup><col><col style="width:76px"><col style="width:78px"><col style="width:74px"><col style="width:84px"><col style="width:74px"><col style="width:118px"></colgroup>
+          <thead><tr><th>机构</th><th class="right">工单量</th><th class="right">准时率</th><th class="right">投诉率</th><th class="right">平均评分</th><th class="right">信用分</th><th class="right">补贴金额（万元）</th></tr></thead>
+          <tbody>
+            <tr data-row="已选中 鼓楼区康乐居家养老服务中心 · 工单量 386 单 · 准时率 97.1%">
+              <td><div class="organ">鼓楼区康乐居家养老服务中心</div><div class="sub mono">ORG202601</div></td>
+              <td class="right num">386</td>
+              <td class="right num">97.1%</td>
+              <td class="right num">1.0%</td>
+              <td class="right num">4.8</td>
+              <td class="right num">96</td>
+              <td class="right num">1.2460</td>
+            </tr>
+            <tr data-row="已选中 鼓楼区颐养康复护理中心 · 工单量 274 单 · 准时率 96.3%">
+              <td><div class="organ">鼓楼区颐养康复护理中心</div><div class="sub mono">ORG202604</div></td>
+              <td class="right num">274</td>
+              <td class="right num">96.3%</td>
+              <td class="right num">1.5%</td>
+              <td class="right num">4.6</td>
+              <td class="right num">91</td>
+              <td class="right num">0.9020</td>
+            </tr>
+            <tr data-row="已选中 温泉街道社区养老服务站 · 工单量 248 单 · 准时率 96.8%">
+              <td><div class="organ">温泉街道社区养老服务站</div><div class="sub mono">ORG202607</div></td>
+              <td class="right num">248</td>
+              <td class="right num">96.8%</td>
+              <td class="right num">1.2%</td>
+              <td class="right num">4.7</td>
+              <td class="right num">94</td>
+              <td class="right num">0.7140</td>
+            </tr>
+            <tr data-row="已选中 华大街道幸福里养老服务中心 · 工单量 193 单 · 准时率 96.9%">
+              <td><div class="organ">华大街道幸福里养老服务中心</div><div class="sub mono">ORG202611</div></td>
+              <td class="right num">193</td>
+              <td class="right num">96.9%</td>
+              <td class="right num">0.9%</td>
+              <td class="right num">4.8</td>
+              <td class="right num">95</td>
+              <td class="right num">0.5360</td>
+            </tr>
+            <tr data-row="已选中 东街街道乐龄助老服务社 · 工单量 167 单 · 准时率 96.8%">
+              <td><div class="organ">东街街道乐龄助老服务社</div><div class="sub mono">ORG202615</div></td>
+              <td class="right num">167</td>
+              <td class="right num">96.8%</td>
+              <td class="right num">1.1%</td>
+              <td class="right num">4.7</td>
+              <td class="right num">93</td>
+              <td class="right num">0.4440</td>
+            </tr>
+            <tr class="total">
+              <td>合计（5 家机构）</td>
+              <td class="right num">1268</td>
+              <td class="right num">96.8%</td>
+              <td class="right num">1.2%</td>
+              <td class="right num">4.7</td>
+              <td class="right num">93.8</td>
+              <td class="right num">3.8420</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <aside class="col">
+    <section class="card">
+      <div class="card-head">
+        <div>
+          <div class="sec-title"><span class="dot"></span>服务类别工单结构</div>
+          <div class="sec-sub">2026-12 · 合计 1268 单</div>
+        </div>
+        <span class="pill">6 类服务</span>
+      </div>
+      <div class="bar-list">
+        <div class="bar-row"><span class="bar-label">助浴</span><span class="bar"><i style="width:83.6%"></i></span><span class="bar-val">286 · 22.6%</span></div>
+        <div class="bar-row"><span class="bar-label">助洁</span><span class="bar"><i style="width:100%"></i></span><span class="bar-val">342 · 27.0%</span></div>
+        <div class="bar-row"><span class="bar-label">助餐</span><span class="bar"><i style="width:93.0%"></i></span><span class="bar-val">318 · 25.1%</span></div>
+        <div class="bar-row"><span class="bar-label">助行</span><span class="bar"><i style="width:44.4%"></i></span><span class="bar-val">152 · 12.0%</span></div>
+        <div class="bar-row"><span class="bar-label">医疗护理</span><span class="bar"><i style="width:34.5%"></i></span><span class="bar-val">118 · 9.3%</span></div>
+        <div class="bar-row"><span class="bar-label">精神慰藉</span><span class="bar"><i style="width:15.2%"></i></span><span class="bar-val">52 · 4.1%</span></div>
+      </div>
+      <div class="bar-note">助洁、助餐、助浴合计 946 单，占 74.6%；医疗护理 118 单均由具备资质的机构承接。</div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div>
+          <div class="sec-title"><span class="dot"></span>本月关键明细</div>
+          <div class="sec-sub">与指标卡口径一致</div>
+        </div>
+      </div>
+      <div class="stat-grid">
+        <div class="stat"><div class="stat-k">投诉单</div><div class="stat-v">15<span>单</span></div></div>
+        <div class="stat"><div class="stat-k">超时未签到预警</div><div class="stat-v">21<span>起</span></div></div>
+        <div class="stat"><div class="stat-k">平均服务时长</div><div class="stat-v">78<span>分钟</span></div></div>
+        <div class="stat"><div class="stat-k">补贴核销率</div><div class="stat-v">97.9<span>%</span></div></div>
+        <div class="stat"><div class="stat-k">预警按期关闭率</div><div class="stat-v">94.4<span>%</span></div></div>
+        <div class="stat"><div class="stat-k">评价平均评分</div><div class="stat-v">4.7<span>分</span></div></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div>
+          <div class="sec-title"><span class="dot"></span>统计口径</div>
+          <div class="sec-sub">第4章流程与关键控制点</div>
+        </div>
+      </div>
+      <div class="policy-list">
+        <div class="policy"><span class="pill">时段</span><span>服务时段 30 分钟粒度，同一老人同一时段仅 1 个有效服务工单</span></div>
+        <div class="policy"><span class="pill green">签到</span><span>300 米围栏，允许提前 30 分钟签到，超时 15 分钟触发预警</span></div>
+        <div class="policy"><span class="pill orange">预警</span><span>响应时限 高 30 / 中 240 / 低 1440 分钟，超时自动升级</span></div>
+        <div class="policy"><span class="pill red">投诉</span><span>首次响应 2 天（2880 分钟），超时升级平台负责人督办</span></div>
+        <div class="policy"><span class="pill gray">金额</span><span>万元保留 4 位小数；个人自付金额=标准金额−补贴金额</span></div>
+      </div>
+    </section>
+  </aside>
+</div>
+
+<footer class="foot"><div>数据口径：服务工单号 work_order_no · 金额单位：万元（4 位小数） · 时长单位：分钟</div><div class="right">居家养老服务平台 · 运营管理端 · 4/4</div></footer>
+</main>
+</div>
+</div>
+<div id="toast"></div>
+<script>
+(function(){
+  var el = document.getElementById("toast");
+  var timer = null;
+  function toast(msg){
+    if(!msg){return;}
+    el.textContent = msg;
+    el.classList.add("on");
+    if(timer){clearTimeout(timer);}
+    timer = setTimeout(function(){el.classList.remove("on");}, 2400);
+  }
+  document.addEventListener("click", function(e){
+    var t = e.target;
+    if(!t || !t.closest){return;}
+    var btn = t.closest("[data-toast]");
+    if(btn){
+      e.preventDefault();
+      toast(btn.getAttribute("data-toast"));
+      return;
+    }
+    var row = t.closest("tr[data-row]");
+    if(row){
+      var rows = row.parentNode.querySelectorAll("tr.sel");
+      for(var i=0;i<rows.length;i++){rows[i].classList.remove("sel");}
+      row.classList.add("sel");
+      toast(row.getAttribute("data-row"));
+      return;
+    }
+    var pick = t.closest(".pick");
+    if(pick){
+      var picks = pick.parentNode.querySelectorAll(".pick.sel");
+      for(var j=0;j<picks.length;j++){picks[j].classList.remove("sel");}
+      pick.classList.add("sel");
+      toast(pick.getAttribute("data-pick"));
+    }
+  }, false);
+})();
+</script>
+</body>
+</html>

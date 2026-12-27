@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="781" viewBox="0 0 1220 781" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>服务前系统数据流图</title>
+<rect x="0" y="0" width="1220" height="781" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2.3"/>
+<polyline fill="none" points="16,711 1204,711" stroke-width="1.7" stroke="#C4D3E1" stroke-linejoin="round"/>
+<g aria-label="图例">
+<rect x="78.3333" y="735" width="36" height="22" fill="#F5F8FC" rx="0" stroke="#405F7D" stroke-width="2.1"/>
+<text x="129.333" y="753.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">外部实体</text>
+<rect x="290.667" y="734" width="36" height="24" fill="#EDF5FE" rx="7" stroke="#235E9C" stroke-width="2.1"/>
+<text x="341.667" y="753.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">处理过程</text>
+<rect x="503" y="735" width="37" height="22" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2"/>
+<rect x="503" y="735" width="11" height="22" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="554" y="753.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">数据存储</text>
+<polyline fill="none" points="715.333,746 745.333,746" stroke-width="2.6" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="756.333,746 744.333,751.34 744.333,740.66"/>
+<text x="766.333" y="753.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">输入处理过程</text>
+<polyline fill="none" points="967.667,746 997.667,746" stroke-width="2.6" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="1008.67,746 996.667,751.34 996.667,740.66"/>
+<text x="1018.67" y="753.20" text-anchor="start" font-size="20" fill="#364F67" font-weight="400">处理过程输出</text>
+</g>
+<g aria-label="1.1 老人建档与能力评估">
+<rect x="506" y="24" width="198" height="243" fill="#EDF5FE" rx="18" stroke="#235E9C" stroke-width="2.7"/>
+<text x="605" y="98.04" text-anchor="middle" font-size="33" fill="#235E9C" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">1.1</text>
+<polyline fill="none" points="569,118.5 641,118.5" stroke-width="2.2" stroke="#83A9CA" stroke-linejoin="round"/>
+<text x="605" y="153.75" text-anchor="middle" font-size="25" fill="#153657" font-weight="700">老人建档</text>
+<text x="605" y="187.75" text-anchor="middle" font-size="25" fill="#153657" font-weight="700">与能力评估</text>
+</g>
+<g aria-label="1.2 服务项目与价格维护">
+<rect x="506" y="292" width="198" height="150" fill="#EDF5FE" rx="18" stroke="#235E9C" stroke-width="2.7"/>
+<text x="605" y="324.62" text-anchor="middle" font-size="27" fill="#235E9C" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">1.2</text>
+<polyline fill="none" points="569,341.36 641,341.36" stroke-width="2.2" stroke="#83A9CA" stroke-linejoin="round"/>
+<text x="605" y="373.79" text-anchor="middle" font-size="23" fill="#153657" font-weight="700">服务项目</text>
+<text x="605" y="405.07" text-anchor="middle" font-size="23" fill="#153657" font-weight="700">与价格维护</text>
+</g>
+<g aria-label="1.3 服务预约下单">
+<rect x="506" y="467" width="198" height="226" fill="#EDF5FE" rx="18" stroke="#235E9C" stroke-width="2.7"/>
+<text x="605" y="549.54" text-anchor="middle" font-size="33" fill="#235E9C" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">1.3</text>
+<polyline fill="none" points="569,570 641,570" stroke-width="2.2" stroke="#83A9CA" stroke-linejoin="round"/>
+<text x="605" y="605.25" text-anchor="middle" font-size="25" fill="#153657" font-weight="700">服务预约下单</text>
+</g>
+<g aria-label="服务人员">
+<rect x="14" y="25" width="166" height="46" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="97" y="55.92" text-anchor="middle" font-size="22" fill="#153657" font-weight="700">服务人员</text>
+</g>
+<g aria-label="街道">
+<rect x="14" y="80" width="166" height="46" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="97" y="110.92" text-anchor="middle" font-size="22" fill="#153657" font-weight="700">街道</text>
+</g>
+<g aria-label="老人">
+<rect x="14" y="140.5" width="166" height="62" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="97" y="179.42" text-anchor="middle" font-size="22" fill="#153657" font-weight="700">老人</text>
+</g>
+<g aria-label="家属">
+<rect x="14" y="222.5" width="166" height="95" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="97" y="277.92" text-anchor="middle" font-size="22" fill="#153657" font-weight="700">家属</text>
+</g>
+<g aria-label="服务机构">
+<rect x="14" y="332.5" width="166" height="67" fill="#F5F8FC" rx="2" stroke="#405F7D" stroke-width="2.3"/>
+<text x="97" y="373.92" text-anchor="middle" font-size="22" fill="#153657" font-weight="700">服务机构</text>
+</g>
+<g aria-label="1.3 → 老人 预约确认">
+<polyline fill="none" points="506,552 231,552 231,189 191,189" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="506,552 231,552 231,189 191,189" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="180,189 192,183.66 192,194.34"/>
+<text x="368.5" y="542.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">预约确认</text>
+</g>
+<g aria-label="1.3 → 家属 预约确认">
+<polyline fill="none" points="506,653 205,653 205,304 191,304" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="506,653 205,653 205,304 191,304" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="180,304 192,298.66 192,309.34"/>
+<text x="355.5" y="643.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">预约确认</text>
+</g>
+<g aria-label="老人 → 1.3 预约申请">
+<polyline fill="none" points="180,172 244,172 244,504 495,504" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="180,172 244,172 244,504 495,504" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="506,504 494,509.34 494,498.66"/>
+<text x="375" y="494.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">预约申请</text>
+</g>
+<g aria-label="家属 → 1.3 代办预约申请">
+<polyline fill="none" points="180,280 218,280 218,604 495,604" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="180,280 218,280 218,604 495,604" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="506,604 494,609.34 494,598.66"/>
+<text x="362" y="594.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">代办预约申请</text>
+</g>
+<g aria-label="家属 → 1.1 监护授权书">
+<polyline fill="none" points="180,236 205,236 205,209 495,209" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="180,236 205,236 205,209 495,209" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="506,209 494,214.34 494,203.66"/>
+<text x="375" y="199.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">监护授权书</text>
+</g>
+<g aria-label="1.1 → 家属 能力等级与服务建议">
+<polyline fill="none" points="506,246 205,246 205,258 191,258" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="506,246 205,246 205,258 191,258" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="180,258 192,252.66 192,263.34"/>
+<text x="375" y="236.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">能力等级与服务建议</text>
+</g>
+<g aria-label="服务人员 → 1.1 量表得分与复核意见">
+<polyline fill="none" points="180,48 495,48" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="180,48 495,48" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="506,48 494,53.34 494,42.66"/>
+<text x="343" y="38.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">量表得分与复核意见</text>
+</g>
+<g aria-label="街道 → 1.1 审核备案意见">
+<polyline fill="none" points="180,103 495,103" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="180,103 495,103" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="506,103 494,108.34 494,97.66"/>
+<text x="343" y="93.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">审核备案意见</text>
+</g>
+<g aria-label="老人 → 1.1 建档申请（含监护授权）">
+<polyline fill="none" points="180,154 495,154" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="180,154 495,154" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="506,154 494,159.34 494,148.66"/>
+<text x="343" y="144.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">建档申请（含监护授权）</text>
+</g>
+<g aria-label="服务机构 → 1.2 项目价格与资质">
+<polyline fill="none" points="180,346 495,346" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="180,346 495,346" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="506,346 494,351.34 494,340.66"/>
+<text x="375" y="336.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">项目价格与资质</text>
+</g>
+<g aria-label="1.2 → 服务机构 项目上架结果">
+<polyline fill="none" points="506,386 191,386" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="506,386 191,386" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="180,386 192,380.66 192,391.34"/>
+<text x="375" y="376.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">项目上架结果</text>
+</g>
+<g aria-label="D6 能力评估">
+<rect x="1034" y="34.5" width="172" height="65" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="1034" y="34.5" width="51" height="65" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="1059.5" y="74.00" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D6</text>
+<text x="1145.5" y="74.56" text-anchor="middle" font-size="21" fill="#075D58" font-weight="700">能力评估</text>
+</g>
+<g aria-label="D1 老人档案">
+<rect x="1034" y="114.5" width="172" height="85" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="1034" y="114.5" width="51" height="85" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="1059.5" y="164.00" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D1</text>
+<text x="1145.5" y="164.56" text-anchor="middle" font-size="21" fill="#075D58" font-weight="700">老人档案</text>
+</g>
+<g aria-label="D2 家属（监护授权）">
+<rect x="1034" y="210.5" width="172" height="83" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="1034" y="210.5" width="51" height="83" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="1059.5" y="259.00" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D2</text>
+<text x="1145.5" y="246.56" text-anchor="middle" font-size="21" fill="#075D58" font-weight="700">家属</text>
+<text x="1145.5" y="272.12" text-anchor="middle" font-size="17" fill="#136760" font-weight="400">（监护授权）</text>
+</g>
+<g aria-label="D5 服务项目">
+<rect x="1034" y="332.5" width="172" height="116" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="1034" y="332.5" width="51" height="116" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="1059.5" y="397.50" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D5</text>
+<text x="1145.5" y="398.06" text-anchor="middle" font-size="21" fill="#075D58" font-weight="700">服务项目</text>
+</g>
+<g aria-label="D7 服务工单">
+<rect x="1034" y="610.5" width="172" height="68" fill="#EBF8F5" rx="0" stroke="#08776F" stroke-width="2.3"/>
+<rect x="1034" y="610.5" width="51" height="68" fill="#08776F" rx="0" stroke="none" stroke-width="2.3"/>
+<text x="1059.5" y="651.50" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700" font-family="Arial, Microsoft YaHei, sans-serif">D7</text>
+<text x="1145.5" y="652.06" text-anchor="middle" font-size="21" fill="#075D58" font-weight="700">服务工单</text>
+</g>
+<g aria-label="D1 → 1.3 老人档案与能力等级">
+<polyline fill="none" points="1034,186 983,186 983,491 715,491" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1034,186 983,186 983,491 715,491" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="704,491 716,485.66 716,496.34"/>
+<text x="843.5" y="481.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">老人档案与能力等级</text>
+</g>
+<g aria-label="D2 → 1.3 监护授权状态">
+<polyline fill="none" points="1034,280 996,280 996,534 715,534" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1034,280 996,280 996,534 715,534" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="704,534 716,528.66 716,539.34"/>
+<text x="850" y="524.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">监护授权状态</text>
+</g>
+<g aria-label="D5 → 1.3 服务项目与价格">
+<polyline fill="none" points="1034,435 1009,435 1009,578 715,578" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1034,435 1009,435 1009,578 715,578" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="704,578 716,572.66 716,583.34"/>
+<text x="856.5" y="568.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">服务项目与价格</text>
+</g>
+<g aria-label="D2 → 1.1 已有授权">
+<polyline fill="none" points="1034,224 1009,224 1009,209 715,209" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1034,224 1009,224 1009,209 715,209" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="704,209 716,203.66 716,214.34"/>
+<text x="843.5" y="199.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">已有授权</text>
+</g>
+<g aria-label="D6 → 1.1 历史评估记录">
+<polyline fill="none" points="1034,48 715,48" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1034,48 715,48" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="704,48 716,42.66 716,53.34"/>
+<text x="869" y="38.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">历史评估记录</text>
+</g>
+<g aria-label="1.1 → D6 能力评估记录">
+<polyline fill="none" points="704,86 1023,86" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="704,86 1023,86" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="1034,86 1022,91.34 1022,80.66"/>
+<text x="869" y="76.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">能力评估记录</text>
+</g>
+<g aria-label="D1 → 1.1 已有档案">
+<polyline fill="none" points="1034,128 715,128" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1034,128 715,128" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="704,128 716,122.66 716,133.34"/>
+<text x="869" y="118.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">已有档案</text>
+</g>
+<g aria-label="1.1 → D1 老人档案">
+<polyline fill="none" points="704,166 1023,166" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="704,166 1023,166" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="1034,166 1022,171.34 1022,160.66"/>
+<text x="869" y="156.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">老人档案</text>
+</g>
+<g aria-label="1.1 → D2 监护授权">
+<polyline fill="none" points="704,246 1023,246" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="704,246 1023,246" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="1034,246 1022,251.34 1022,240.66"/>
+<text x="843.5" y="236.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">监护授权</text>
+</g>
+<g aria-label="D5 → 1.2 原项目与价格">
+<polyline fill="none" points="1034,346 715,346" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1034,346 715,346" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="704,346 716,340.66 716,351.34"/>
+<text x="843.5" y="336.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">原项目与价格</text>
+</g>
+<g aria-label="1.2 → D5 服务项目与价格">
+<polyline fill="none" points="704,386 1023,386" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="704,386 1023,386" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="1034,386 1022,391.34 1022,380.66"/>
+<text x="843.5" y="376.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">服务项目与价格</text>
+</g>
+<g aria-label="D7 → 1.3 时段占用记录">
+<polyline fill="none" points="1034,624 715,624" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="1034,624 715,624" stroke-width="2.55" stroke="#235E9C" stroke-linejoin="round"/>
+<polygon fill="#235E9C" points="704,624 716,618.66 716,629.34"/>
+<text x="869" y="614.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">时段占用记录</text>
+</g>
+<g aria-label="1.3 → D7 服务工单（待派单）">
+<polyline fill="none" points="704,665 1023,665" stroke-width="8.55" stroke="#FFFFFF" stroke-linejoin="round"/>
+<polyline fill="none" points="704,665 1023,665" stroke-width="2.55" stroke="#A85212" stroke-linejoin="round"/>
+<polygon fill="#A85212" points="1034,665 1022,670.34 1022,659.66"/>
+<text x="869" y="655.55" text-anchor="middle" font-size="21" fill="#153657" font-weight="400">服务工单（待派单）</text>
+</g>
+</svg>
